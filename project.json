@@ -1,0 +1,29 @@
+{
+  "id": "Vision and Scope Document",
+  "description": "Vision and Scope Document",
+  "documents": [
+    "VMS.json",
+    "SRS.json"
+  ],
+  "traceability": {
+    "reference": {
+      "name": "reference",
+      "source": "references",
+      "target": "is referenced by"
+    },
+    "satisfaction": {
+      "name": "satisfaction",
+      "source": "satisfies",
+      "target": "is satisfied by"
+    },
+    "verification": {
+      "name": "verification",
+      "source": "verifies",
+      "target": "is verified by"
+    }
+  },
+  "metadata": {
+    "format": "2.22",
+    "saveHistory": true
+  }
+}

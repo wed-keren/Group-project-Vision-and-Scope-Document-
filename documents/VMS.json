@@ -1,0 +1,2324 @@
+{
+  "id": "VMS",
+  "guid": "556dfa50-243c-4bb2-ba1d-c8424c5046e9",
+  "name": "VOLUNTEER MANAGEMENT SYSTEM",
+  "lastId": 219,
+  "createdOn": "2026-12-07T05:19:17.461Z",
+  "createdBy": {
+    "name": "T00758528",
+    "email": "t00758528@mytru.ca",
+    "company": "Thompson Rivers University"
+  },
+  "lastChangedOn": "2026-12-07T06:53:13.920Z",
+  "lastChangedBy": {
+    "name": "T00758528",
+    "email": "t00758528@mytru.ca",
+    "company": "Thompson Rivers University"
+  },
+  "data": [
+    {
+      "id": "2",
+      "guid": "4037a295-a6a2-4f19-9704-df2fe2178e43",
+      "text": "<p>Vision and Scope Document</p>"
+    },
+    {
+      "id": "3",
+      "guid": "304e936c-587f-42d4-8b1c-be69cd80852e",
+      "text": "<p>for</p>"
+    },
+    {
+      "id": "4",
+      "guid": "fecfbae9-0508-4f80-93a2-763107d8a8ac",
+      "text": "<p>Volunteer Management System</p>"
+    },
+    {
+      "id": "5",
+      "guid": "70f98823-e51a-48e9-bb27-51c423b08dc4",
+      "text": "<p>Version 1.0 approved</p>"
+    },
+    {
+      "id": "6",
+      "guid": "f741e613-c45d-4f6b-8432-4694380eaa5d",
+      "text": "<p>Prepared by Sulav, Mahdi, Jaydin</p>"
+    },
+    {
+      "id": "7",
+      "guid": "fbb34ac7-81df-4c12-85cc-1d80a11dd99c",
+      "text": "<p>Prepared for the City of Kamloops</p>"
+    },
+    {
+      "id": "8",
+      "guid": "c38eb37a-88d9-4d11-9b04-8f64c8c479af",
+      "text": "<p>SENG 3130 – Software Requirements and Specifications</p>"
+    },
+    {
+      "id": "9",
+      "guid": "9901061e-1eab-4dde-a6c2-4ca4733d3784",
+      "text": "<p>2026/10/20</p>"
+    },
+    {
+      "id": "10",
+      "guid": "c57ee345-d0c9-4da6-a3b4-b7f29f391058",
+      "heading": "Revision History",
+      "children": [
+        {
+          "id": "11",
+          "guid": "474c3282-bb2e-48e8-9f7e-807565bb7bd0",
+          "text": "<table><thead><tr><th>Name</th><th>Date</th><th>Reason For Changes</th><th>Version</th></tr></thead><tbody><tr><td>Sulav</td><td>Oct 1</td><td>Importing from docs</td><td>1</td></tr><tr><td>Jaydin</td><td>Oct 1</td><td>Added part 3 from doc 2</td><td>2</td></tr><tr><td>Mahdi</td><td>Oct 1</td><td>Added parts from docs 3</td><td>3</td></tr><tr><td>Jaydin</td><td>Oct 20</td><td>Corrected based on feedback from assignment 1</td><td>4</td></tr><tr><td>[Name]</td><td>Dec 6</td><td>Revised to meet the Vision and Scope template and all Assignment 1 questions</td><td>5</td></tr></tbody></table>"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "guid": "bb61653e-98c7-472a-ae31-078427290ebe",
+      "heading": "Business Requirements",
+      "children": [
+        {
+          "id": "13",
+          "guid": "ad6a6067-c1f5-400a-901e-a86a550b7e13",
+          "text": "<p>The Volunteer Management System (VMS) will provide the City of Kamloops with a centralized online system for managing volunteers and connecting them with senior citizens and elementary students who require assistance. The system is intended to replace the current manual volunteer management process, reduce assignment delays, improve planning, and encourage greater community participation.</p>"
+        },
+        {
+          "id": "14",
+          "guid": "b0a26647-4474-4681-9610-030c517c143a",
+          "heading": "Background",
+          "children": [
+            {
+              "id": "15",
+              "guid": "28d09105-9712-4916-a0e2-8c01ed9ad073",
+              "text": "<p>During the COVID-19 pandemic, the City of Kamloops lost its connection with many of its volunteers. At the same time, many senior citizens need help, and the city faces a shortage of daily care workers. The city therefore needs volunteers who can support seniors, for example by making daily check-in calls and providing wellness education. The administrator of elementary education has also raised concerns about young students who need more dedicated hours of coaching than the city’s limited number of teachers can offer. Currently, volunteer registration, verification, and assignment are manual, which makes it difficult for the Mayor’s Office to maintain accurate information about volunteers and community needs. The proposed VMS will provide a centralized platform where volunteers can register, be verified and approved, have their activities recorded, and receive suitable assignments.</p>"
+            }
+          ]
+        },
+        {
+          "id": "16",
+          "guid": "f7a2341e-5cee-4bb7-9e61-0029578e6a4d",
+          "heading": "Business Problem or Opportunity",
+          "children": [
+            {
+              "id": "17",
+              "guid": "1a6995b2-69e8-4baa-b975-ac1221a5ddb9",
+              "text": "<p>The current volunteer assignment process is manual and takes around two weeks. The main cause is the police certificate check: volunteer data is sent manually, and the check takes around ten working days. The city also has no centralized system showing accurate numbers of people who need help (estimated at 10,000 to 15,000 senior cases) and of available volunteers, so it cannot plan properly. As a result, the city frequently faces unexpected volunteer shortages.</p>"
+            },
+            {
+              "id": "18",
+              "guid": "e39be3c0-1b37-4078-a0aa-46297d63f56f",
+              "text": "<p>The city has considered alternatives. Continuing with the manual process does not solve the delay or the lack of accurate data. General-purpose volunteer platforms exist, but they do not connect to the government’s new automated police certificate system, do not focus on senior support and student coaching, and do not provide the demand forecasting the city needs. A custom VMS is the better choice because it is built around the city’s services, its verification process, and its partnerships with local businesses.</p>"
+            },
+            {
+              "id": "19",
+              "guid": "103d7edd-22b3-48e1-bcff-37e5d3672e12",
+              "text": "<p>The VMS creates the following business opportunities:</p>",
+              "children": [
+                {
+                  "id": "20",
+                  "guid": "2113b375-7048-4a73-9e5f-784e083f2a5f",
+                  "text": "<p>OP-1 Faster volunteer approval: the government is replacing the manual police certificate validation with an automated system that should process checks within 48 hours instead of about ten working days. Connecting the VMS to it allows volunteers to be approved and assigned much faster.</p>"
+                },
+                {
+                  "id": "21",
+                  "guid": "4effddb6-adb4-45af-ad59-dbf0a7c60bac",
+                  "text": "<p>OP-2 Better planning: a centralized record of senior cases, student cases, and available volunteers lets the city see real demand and plan ahead instead of reacting to shortages.</p>"
+                },
+                {
+                  "id": "22",
+                  "guid": "1d87854c-df0c-43d0-aa2a-08ce8cabf022",
+                  "text": "<p>OP-3 Filling the care-worker gap: volunteers can provide daily calls and wellness education to seniors, helping to cover the shortage of daily care workers.</p>"
+                },
+                {
+                  "id": "23",
+                  "guid": "782d85a0-6e6c-4a44-a989-ed58d477fb6d",
+                  "text": "<p>OP-4 Additional student support: qualified volunteers can provide extra coaching for elementary students with special cases, beyond what the limited number of teachers can offer.</p>"
+                },
+                {
+                  "id": "24",
+                  "guid": "212323a4-0f40-482d-ad56-03037d798b14",
+                  "text": "<p>OP-5 Community and economic benefits: engaging residents in beneficial activities is expected to reduce the crime rate and eventually increase business transactions in the downtown area and at local shops by 10%. Local businesses can sponsor promotions for volunteers, creating a win-win situation.</p>"
+                }
+              ]
+            },
+            {
+              "id": "25",
+              "guid": "ac9bdde9-8339-47eb-a633-9425396b59d7",
+              "text": "<p>The potential customers of the VMS have the following needs:</p>",
+              "children": [
+                {
+                  "id": "26",
+                  "guid": "4cc5cf17-7041-43b7-ab39-bb5906c8a2ad",
+                  "text": "<p>CN-1 Senior citizens need regular support, such as daily calls and wellness education, within a few days of asking for help.</p>"
+                },
+                {
+                  "id": "27",
+                  "guid": "05dbf0d8-1c72-473c-a031-8f356a88234a",
+                  "text": "<p>CN-2 Elementary students with special cases need additional coaching from volunteers who have the minimum educational skills.</p>"
+                },
+                {
+                  "id": "28",
+                  "guid": "1941a1a3-a086-490a-b762-c536c01c34cc",
+                  "text": "<p>CN-3 The Mayor’s Office needs accurate, up-to-date numbers of cases and volunteers, and early warning of shortages.</p>"
+                },
+                {
+                  "id": "29",
+                  "guid": "a9cf1282-637f-4df8-bf1a-2cf6cda6fc62",
+                  "text": "<p>CN-4 Volunteers need a simple way to register, get verified quickly, and receive assignments.</p>"
+                },
+                {
+                  "id": "30",
+                  "guid": "47ebff88-61ef-4dd7-8c93-b75bdca9f04e",
+                  "text": "<p>CN-5 Local businesses need more customers and a safer community.</p>"
+                }
+              ]
+            },
+            {
+              "id": "31",
+              "guid": "0420b6f0-c852-4346-b8f6-17497e148d41",
+              "text": "<p>Below is a problem statement:</p>",
+              "children": [
+                {
+                  "id": "32",
+                  "guid": "50e20751-a137-461e-9a06-fc3e4dd140f7",
+                  "text": "<p><strong>Situation:</strong> The City of Kamloops lost contact with many volunteers during the COVID-19 pandemic, while many senior citizens and elementary students require additional support and the city faces a shortage of daily care workers.</p>"
+                },
+                {
+                  "id": "33",
+                  "guid": "1c576749-c5ed-40f3-940d-e53fd2b85ae2",
+                  "text": "<p><strong>Problem:</strong> The current manual process takes around two weeks to assign a volunteer, mainly because of the manual police certificate check, and there is no central place showing accurate numbers of cases and volunteers.</p>"
+                },
+                {
+                  "id": "34",
+                  "guid": "d1bf836b-e9ae-420b-9f84-2daf8748f3df",
+                  "text": "<p><strong>Implication:</strong> If the problem is not addressed, people will wait too long for assistance, unexpected volunteer shortages will continue, and the city will have difficulty planning its services.</p>"
+                },
+                {
+                  "id": "35",
+                  "guid": "2f7d6bd8-6698-4034-a760-c77fc3919869",
+                  "text": "<p><strong>Benefit:</strong> A centralized system can reduce volunteer assignment time to three days, improve the accuracy of information, support better planning, increase volunteer participation, and support local businesses.</p>"
+                },
+                {
+                  "id": "36",
+                  "guid": "58153a30-8fe2-4f3d-a814-c7f91bd57037",
+                  "text": "<p><strong>Vision:</strong> Approved volunteers are efficiently matched with people who need assistance, while city staff monitor demand, volunteer availability, and forecasted needs for the coming week.</p>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "37",
+          "guid": "ddfebb5e-0d27-44a1-8c84-db68ea465d0f",
+          "heading": "Business Objectives",
+          "children": [
+            {
+              "id": "38",
+              "guid": "83b677e4-2272-42a6-91a3-f146e0145310",
+              "text": "<p>The Volunteer Management System has the following measurable business objectives:</p>",
+              "children": [
+                {
+                  "id": "39",
+                  "guid": "14e492be-67b8-4982-9709-2b3856753e9a",
+                  "text": "<p>BO-1 Track at least 60% of the senior cases in the city (about 6,000 to 9,000 of the estimated 10,000 to 15,000 cases) during the first year of operation.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-21"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-21"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "40",
+                  "guid": "1cd64260-a4e3-4273-8866-9da7f49cc8b9",
+                  "text": "<p>BO-2 Provide volunteer support to at least 85% of reported cases during the first year of operation.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-22",
+                      "VMS-21"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-22",
+                          "VMS-21"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "41",
+                  "guid": "e858e38c-e031-4ac3-905e-634eb182c651",
+                  "text": "<p>BO-3 Reduce volunteer assignment time to 30% of the current time, so that seniors receive volunteer services within three days.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-20"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-20"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "42",
+                  "guid": "a673a436-204e-41d4-9a58-7ae7867cf840",
+                  "text": "<p>BO-4 Reduce unexpected volunteer shortages to fewer than two times per year by notifying the city daily with the forecasted cases for the next week.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-21"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-21"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "43",
+                  "guid": "e1a77a66-93c4-4e0e-8a5e-2ea389b4065d",
+                  "text": "<p>BO-5 Help increase business transactions in the downtown area and at local shops by 10% by engaging residents in volunteering and through sponsor promotions (target period to be confirmed with the Mayor).</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-24"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-24"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "44",
+          "guid": "25f1055d-1b15-42ad-adf2-141656c48c53",
+          "heading": "Success Metrics",
+          "children": [
+            {
+              "id": "45",
+              "guid": "ab757a16-d0be-406a-9982-90dd0f39e6aa",
+              "text": "<p>The Mayor can use the following indicators to measure the success of the Volunteer Management System:</p>",
+              "children": [
+                {
+                  "id": "46",
+                  "guid": "281afbdf-46a5-4751-9679-0a660dd0a0fb",
+                  "text": "<p><strong>SM-1 Case coverage</strong><br><strong>Target:</strong> At least 60% of senior cases in the city tracked within the first year<br><strong>How it is measured:</strong> Number of senior cases in the VMS compared with the estimated 10,000 to 15,000 senior cases in the city</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-39"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-39"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "47",
+                  "guid": "57f69061-8c93-48ac-a0a8-67b9774140c1",
+                  "text": "<p><strong>SM-2 Service rate</strong><br><strong>Target:</strong> At least 85% of reported cases receive a volunteer within the first year<br><strong>How it is measured:</strong> Monthly report of reported cases versus cases with an assigned volunteer</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-40"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-40"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "48",
+                  "guid": "5ebff6d7-2f07-4f8e-857a-b8b54b344f4d",
+                  "text": "<p><strong>SM-3 Assignment time</strong><br><strong>Target:</strong> Three days or less from a case being reported to a volunteer being assigned<br><strong>How it is measured:</strong> Average time calculated from system timestamps</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-41"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-41"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "49",
+                  "guid": "a3fb01fd-5daf-4303-aa92-97cc84916f0f",
+                  "text": "<p><strong>SM-4 Volunteer shortages</strong><br><strong>Target:</strong> Fewer than two unexpected shortages per year<br><strong>How it is measured:</strong> A shortage is recorded whenever a case cannot be assigned within three days</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-42"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-42"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "50",
+                  "guid": "a69b5412-ae08-4147-9731-f5b90c4c976b",
+                  "text": "<p><strong>SM-5 Business transactions</strong><br><strong>Target:</strong> 10% increase in transactions downtown and at local shops<br><strong>How it is measured:</strong> Sales reports from sponsoring businesses and city business data, compared with the year before launch</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-43"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-43"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "51",
+              "guid": "8f1ea9e9-2b7c-4088-b4df-c0b3dd94b8bc",
+              "text": "<p>The factors that will have the greatest impact on success are:</p>",
+              "children": [
+                {
+                  "id": "52",
+                  "guid": "e09f9c22-b765-4a6b-b32d-530242f2147a",
+                  "text": "<p>SF-1 Internal (within the city’s control): keeping volunteer and case information up to date.</p>"
+                },
+                {
+                  "id": "53",
+                  "guid": "d6363a1d-f0ae-4d2b-9f76-21be2748d7fe",
+                  "text": "<p>SF-2 Internal (within the city’s control): training staff to use the system.</p>"
+                },
+                {
+                  "id": "54",
+                  "guid": "99d8a9f5-0081-4a76-ba49-aa5d03c809e9",
+                  "text": "<p>SF-3 Internal (within the city’s control): promoting the program to residents.</p>"
+                },
+                {
+                  "id": "55",
+                  "guid": "5688bd6f-c6fe-4b21-ac8e-0848a3a66454",
+                  "text": "<p>SF-4 Internal (within the city’s control): recruiting local business sponsors.</p>"
+                },
+                {
+                  "id": "56",
+                  "guid": "0b11639e-f83d-474e-a9be-32b7ddd42bf8",
+                  "text": "<p>SF-5 External: the availability and processing speed of the government’s automated police certificate system.</p>"
+                },
+                {
+                  "id": "57",
+                  "guid": "164bbab5-6204-4360-93b8-08e179936945",
+                  "text": "<p>SF-6 External: the number of residents willing to volunteer.</p>"
+                },
+                {
+                  "id": "58",
+                  "guid": "577649b0-49ac-48e5-b24a-3fb01e7fc25a",
+                  "text": "<p>SF-7 External: the continued participation of local businesses.</p>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "59",
+          "guid": "24f435df-2062-44ad-ab34-7478e5d28757",
+          "heading": "Vision Statement",
+          "children": [
+            {
+              "id": "60",
+              "guid": "ba0d7a3c-6087-4035-9d50-a7dfb9b6288d",
+              "text": "<p>This is a vision statement:</p>",
+              "children": [
+                {
+                  "id": "61",
+                  "guid": "6701c9e1-a6d1-4241-bc34-e9a0b1e56808",
+                  "text": "<p><strong>For</strong> senior citizens, elementary students, volunteers, the Mayor’s Office, school administrators, and local businesses</p>"
+                },
+                {
+                  "id": "62",
+                  "guid": "375d7bfb-728b-4d40-8455-e100c0948a61",
+                  "text": "<p><strong>Who</strong> need an efficient way to connect people requiring assistance with qualified, verified volunteers</p>"
+                },
+                {
+                  "id": "63",
+                  "guid": "6b2977ee-9abc-4f58-b8d0-738e88736672",
+                  "text": "<p><strong>The</strong> Volunteer Management System</p>"
+                },
+                {
+                  "id": "64",
+                  "guid": "403a2104-8a6c-4554-a58a-937ee7d1ce3c",
+                  "text": "<p><strong>Is</strong> an online volunteer management and coordination system</p>"
+                },
+                {
+                  "id": "65",
+                  "guid": "9b5ea8f7-d5df-40df-a590-81d3bd27c1cc",
+                  "text": "<p><strong>That</strong> enables volunteer registration, automated background-check tracking, case tracking, volunteer matching and assignment, daily demand forecasts, activity tracking, and volunteer incentives</p>"
+                },
+                {
+                  "id": "66",
+                  "guid": "320d05a2-5bc4-4be2-9c05-a6af030aabe9",
+                  "text": "<p><strong>Unlike</strong> the current manual volunteer management process</p>"
+                },
+                {
+                  "id": "67",
+                  "guid": "82de5be4-0ced-4474-927d-64eee00ddf4a",
+                  "text": "<p><strong>Our product</strong> provides a centralized and efficient platform that connects approved volunteers with community needs within three days, prevents unexpected shortages, and encourages greater volunteer participation.</p>"
+                }
+              ]
+            },
+            {
+              "id": "68",
+              "guid": "8bc3a1be-0627-40d3-a8a5-90699957e9a2",
+              "text": "<p>The VMS satisfies each stakeholder group: seniors and students receive timely support, volunteers get a simple process and rewards, the Mayor’s Office gets accurate data and early warnings, school administrators get qualified volunteers, and local businesses gain customers and a safer community.</p>"
+            }
+          ]
+        },
+        {
+          "id": "69",
+          "guid": "fd6a9fb8-e359-461f-a521-20910647e7f5",
+          "heading": "Business Risks",
+          "children": [
+            {
+              "id": "70",
+              "guid": "28b13eb0-107a-4011-8c10-fb1725889413",
+              "text": "<p>The development and operation of the Volunteer Management System may involve several business risks. One major risk is insufficient volunteer participation. If there are not enough registered and approved volunteers, the system may not be able to support all reported cases. This risk can be reduced by providing incentives such as promotions and discounts from participating local businesses. Another risk is the dependency on the government’s automated police certificate system. Delays or technical problems with the background-check system could delay volunteer approval and assignment. The city should monitor this dependency and have appropriate procedures for handling verification delays. User adoption is also a potential risk. Volunteers and city staff may have difficulties adapting to the new system. Providing a simple interface, clear procedures, and appropriate training can help reduce this risk. Finally, inaccurate or outdated information about volunteer availability or community cases could result in unsuitable assignments. Regular updates and proper access controls can help maintain accurate information.</p>"
+            },
+            {
+              "id": "71",
+              "guid": "1d95608c-d648-46e4-ab14-6b0dc1aaf287",
+              "text": "<p>The major risks, their estimated severity, and mitigation actions are:</p>",
+              "children": [
+                {
+                  "id": "72",
+                  "guid": "5e199bca-a301-47f6-9328-793e3ac31ead",
+                  "text": "<p><strong>RI-1 Not enough volunteers register</strong><br><strong>Likelihood:</strong> Medium<br><strong>Impact:</strong> High<br><strong>Mitigation:</strong> Incentives from local businesses; promotion campaigns</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-80"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-80"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "73",
+                  "guid": "0012096e-c821-49a4-87ef-9f19f31d396f",
+                  "text": "<p><strong>RI-2 Delays in the government police certificate system</strong><br><strong>Likelihood:</strong> Medium<br><strong>Impact:</strong> High<br><strong>Mitigation:</strong> Monitor turnaround times; manual backup procedure for delays</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-86"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-86"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "74",
+                  "guid": "f5eb8760-0f06-4ae9-9945-3155d7e78960",
+                  "text": "<p><strong>RI-3 Staff and volunteers find the system hard to use</strong><br><strong>Likelihood:</strong> Medium<br><strong>Impact:</strong> Medium<br><strong>Mitigation:</strong> Simple interface, training, and a test period before launch</p>"
+                },
+                {
+                  "id": "75",
+                  "guid": "2bf88634-c80b-4dc8-9471-2aaa40a21402",
+                  "text": "<p><strong>RI-4 Volunteer or case information is outdated</strong><br><strong>Likelihood:</strong> Low<br><strong>Impact:</strong> Medium<br><strong>Mitigation:</strong> Regular data reviews and role-based access controls</p>"
+                },
+                {
+                  "id": "76",
+                  "guid": "6ed4371f-52b9-4c72-b583-73116fd0ae66",
+                  "text": "<p><strong>RI-5 Local businesses stop offering incentives</strong><br><strong>Likelihood:</strong> Low<br><strong>Impact:</strong> Medium<br><strong>Mitigation:</strong> Recognition programs; recruit new business partners</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-82",
+                      "VMS-87"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-82",
+                          "VMS-87"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "77",
+          "guid": "89ac951a-7016-42ed-87ff-58b7b668ed2e",
+          "heading": "Business Assumptions and Dependencies",
+          "children": [
+            {
+              "id": "78",
+              "guid": "715083c0-5c48-4be2-a5e3-17d34ef9ead8",
+              "text": "<p>The project is based on the following assumptions:</p>",
+              "children": [
+                {
+                  "id": "79",
+                  "guid": "a5660151-0349-4cf9-bfea-e82dc27c8c53",
+                  "text": "<p>AS-1 There are about 10,000 to 15,000 senior cases in the city that need help. This is an estimate; actual figures are not yet available.</p>"
+                },
+                {
+                  "id": "80",
+                  "guid": "e739ba19-99f7-4093-a828-fdcadf2c71a5",
+                  "text": "<p>AS-2 Enough residents will be willing to register and volunteer through the VMS.</p>"
+                },
+                {
+                  "id": "81",
+                  "guid": "d053f4c3-a720-4e72-b97b-45d2d35ab839",
+                  "text": "<p>AS-3 Engaging residents in volunteering will reduce the crime rate and eventually increase business transactions downtown and at local shops by 10%.</p>"
+                },
+                {
+                  "id": "82",
+                  "guid": "f6b042eb-f317-48af-9f68-9e937a1ee89e",
+                  "text": "<p>AS-4 Local business owners will sponsor the program by offering promotions to volunteers.</p>"
+                },
+                {
+                  "id": "83",
+                  "guid": "087bcd86-7b1e-4519-9217-1e0a5ac1661b",
+                  "text": "<p>AS-5 Elementary students will continue to use their existing online teaching services; volunteers will only provide additional coaching for special cases.</p>"
+                },
+                {
+                  "id": "84",
+                  "guid": "308db426-a26e-45d9-9d98-58c5055a11f3",
+                  "text": "<p>AS-6 The Mayor’s Office and authorized staff will keep information about volunteers and cases accurate and up to date.</p>"
+                }
+              ]
+            },
+            {
+              "id": "85",
+              "guid": "138f6fc1-fba3-47d0-859d-278cc36ab599",
+              "text": "<p>The system also has the following dependencies:</p>",
+              "children": [
+                {
+                  "id": "86",
+                  "guid": "ba5059e8-1288-4c57-8842-7cf9661d68dd",
+                  "text": "<p>DE-1 The VMS depends on the government’s automated police certificate system for volunteer background checks. This system is currently under testing, is expected to be ready within the next few months, and should process background checks within 48 hours.</p>"
+                },
+                {
+                  "id": "87",
+                  "guid": "ba7c37c1-5bc8-4439-8d86-67e0c5585901",
+                  "text": "<p>DE-2 The VMS depends on local business sponsors to provide promotions that motivate volunteers.</p>"
+                },
+                {
+                  "id": "88",
+                  "guid": "10ff78ab-f3cd-4390-9c11-c195b7df4eba",
+                  "text": "<p>DE-3 The VMS depends on reliable internet access and hosting infrastructure so that volunteers and city staff can use the online system.</p>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "89",
+      "guid": "e63fb9b8-78a0-4b32-ad4b-3ca0b4d0c9d2",
+      "heading": "Scope and Limitations",
+      "children": [
+        {
+          "id": "90",
+          "guid": "6d05e2dd-ed22-48a0-9b9b-8dd45fb570e4",
+          "text": "<p>The Volunteer Management System (VMS) will be designed to organize and improve the way volunteers are managed and assigned to people who require assistance. The system will primarily support senior citizens by providing services such as regular check-in calls and wellness education. It will also assist students who require extra coaching or academic support. The VMS will store and manage important volunteer information, including qualifications, availability, background-check status, assigned cases, and current volunteer demand. One of the main objectives is to shorten the volunteer assignment process from approximately two weeks to three days and help prevent unexpected shortages of volunteers.</p>"
+        },
+        {
+          "id": "91",
+          "guid": "6f310ae7-2c3c-4a3e-a635-a84808c20f16",
+          "heading": "Major Features",
+          "children": [
+            {
+              "id": "92",
+              "guid": "8cf52b9b-9e63-4a4e-b604-4676592213f9",
+              "text": "<p>The main features of the VMS are:</p>",
+              "children": [
+                {
+                  "id": "93",
+                  "guid": "c51e8f1b-c129-4d01-9461-d82f4654240b",
+                  "text": "<p>FE-1 Volunteer Registration: allow volunteers to register online, and allow administrators to review, approve, and manage volunteer information.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-40",
+                      "VMS-41"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-40",
+                          "VMS-41"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "94",
+                  "guid": "c20ea535-141e-4018-ae5c-807c0a2e1c47",
+                  "text": "<p>FE-2 Availability Tracking: record when volunteers are available to provide services.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-42"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-42"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "95",
+                  "guid": "ce897ab2-321b-4cc6-888e-f8fafad12433",
+                  "text": "<p>FE-3 Qualification Tracking: keep track of volunteer skills, qualifications, and areas of expertise.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-40"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-40"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "96",
+                  "guid": "87421afc-45e6-44ed-bdeb-77d28358a926",
+                  "text": "<p>FE-4 Background-Check Tracking: monitor whether a volunteer’s police certificate from the government system has been completed or is still pending.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-41"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-41"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "97",
+                  "guid": "bbe617f2-3353-4915-9ddd-eb34b7f4e9ca",
+                  "text": "<p>FE-5 Case Management: record and organize information about individuals who require support.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-39"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-39"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "98",
+                  "guid": "a67d774a-30f2-4b7a-90d6-6738a6137c4b",
+                  "text": "<p>FE-6 Volunteer Matching: match qualified volunteers with seniors or students based on their needs, qualifications, and availability.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-40",
+                      "VMS-41"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-40",
+                          "VMS-41"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "99",
+                  "guid": "e8cad087-6d5f-4cf3-978f-1458eab5665f",
+                  "text": "<p>FE-7 Assignment Management: allow administrators to assign volunteers to specific cases.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-40",
+                      "VMS-41"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-40",
+                          "VMS-41"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "100",
+                  "guid": "4633b8e8-1896-420a-afe6-89fa8659ce3b",
+                  "text": "<p>FE-8 Activity Tracking: record the hours and services each volunteer provides.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-40"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-40"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "101",
+                  "guid": "37d7401d-9ac6-4296-8849-a2e474a71515",
+                  "text": "<p>FE-9 Demand Forecasting: provide daily forecasts of expected cases for the following week.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-42"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-42"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "102",
+                  "guid": "b1d45ab9-d37f-4fb9-8c4a-a6e629e03a3a",
+                  "text": "<p>FE-10 Notifications: send daily alerts to administrators about volunteer needs, assignments, and possible shortages, and send volunteers their upcoming assignments and any changes.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-41",
+                      "VMS-42"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-41",
+                          "VMS-42"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "103",
+                  "guid": "f8d1ef5d-fec3-4920-8867-ec365c32f787",
+                  "text": "<p>FE-11 Volunteer Incentives: let volunteers view and redeem promotions and discounts from participating local businesses.</p>",
+                  "links": {
+                    "satisfaction": [
+                      "VMS-43"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-43"
+                        ],
+                        "type": "satisfaction"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:00.135Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "104",
+          "guid": "e60f6e5d-5edf-4265-b102-3dab4860c769",
+          "heading": "Scope of Initial Release",
+          "children": [
+            {
+              "id": "105",
+              "guid": "5ad65f70-57f9-4b3b-8ded-f075b4494c64",
+              "text": "<p>The first release will focus on the features that solve the city’s most urgent problems: slow assignments, inaccurate data, and volunteer shortages. Seniors will receive help faster, students will be matched with volunteers who have the right qualifications, administrators will have one accurate source of information, and volunteers will have a simple way to register and see their assignments. The system must be easy to use, reliable, and must protect personal information.</p>"
+            },
+            {
+              "id": "106",
+              "guid": "32e2b11b-c633-42db-ad0c-443212883b6e",
+              "text": "<p>The features planned for each release are:</p>",
+              "children": [
+                {
+                  "id": "107",
+                  "guid": "bff5f71b-b5d0-4d9a-995d-d7cba60b9744",
+                  "text": "<p><strong>Feature:</strong> FE-1 Volunteer Registration<br><strong>Release 1.0:</strong> Full</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-93"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-93"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "108",
+                  "guid": "691cd1b5-f010-49e8-abf4-00ddc70b1cd8",
+                  "text": "<p><strong>Feature:</strong> FE-2 Availability Tracking<br><strong>Release 1.0:</strong> Full</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-94"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-94"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "109",
+                  "guid": "2f14d152-5f5a-40ec-8f94-fc005b079366",
+                  "text": "<p><strong>Feature:</strong> FE-3 Qualification Tracking<br><strong>Release 1.0:</strong> Full</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-95"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-95"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "110",
+                  "guid": "f9c693ea-b857-465f-b734-bed842fb29a3",
+                  "text": "<p><strong>Feature:</strong> FE-4 Background-Check Tracking<br><strong>Release 1.0:</strong> Full</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-96"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-96"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "111",
+                  "guid": "4c4605e1-9702-43f9-a471-0e2b58be7ede",
+                  "text": "<p><strong>Feature:</strong> FE-5 Case Management<br><strong>Release 1.0:</strong> Full</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-97"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-97"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "112",
+                  "guid": "be823413-fc1f-4c30-9825-4711439de37e",
+                  "text": "<p><strong>Feature:</strong> FE-6 Volunteer Matching<br><strong>Release 1.0:</strong> Full</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-98"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-98"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "113",
+                  "guid": "55fee248-cea5-4e72-83ab-665e281fbb12",
+                  "text": "<p><strong>Feature:</strong> FE-7 Assignment Management<br><strong>Release 1.0:</strong> Full</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-99"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-99"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "114",
+                  "guid": "a4909b26-c423-4fee-956e-5bbb4035bf2c",
+                  "text": "<p><strong>Feature:</strong> FE-8 Activity Tracking<br><strong>Release 1.0:</strong> Basic hours log<br><strong>Later release:</strong> Detailed reports</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-100"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-100"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "115",
+                  "guid": "ca1affa2-afbe-4cd0-b72c-e1b09e3d2830",
+                  "text": "<p><strong>Feature:</strong> FE-9 Demand Forecasting<br><strong>Release 1.0:</strong> Weekly forecast<br><strong>Later release:</strong> More accurate forecasting</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-101"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-101"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "116",
+                  "guid": "8651dc9f-86ea-49d4-90b5-070f4c2577b9",
+                  "text": "<p><strong>Feature:</strong> FE-10 Notifications<br><strong>Release 1.0:</strong> Full</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-102"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-102"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "117",
+                  "guid": "fa765b2f-d2a7-4c5f-9a52-efddedfe36f7",
+                  "text": "<p><strong>Feature:</strong> FE-11 Volunteer Incentives<br><strong>Release 1.0:</strong> Basic list of offers<br><strong>Later release:</strong> Reward and recognition program</p>",
+                  "links": {
+                    "reference": [
+                      "VMS-103"
+                    ]
+                  },
+                  "history": [
+                    {
+                      "addedLink": {
+                        "target": [
+                          "VMS-103"
+                        ],
+                        "type": "reference"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T06:53:13.920Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "118",
+          "guid": "a225db37-2b1b-4f9a-bd7e-dda17ab785c8",
+          "heading": "Scope of Subsequent Releases",
+          "children": [
+            {
+              "id": "119",
+              "guid": "ebf95d22-4566-46f7-afc0-96dcb2f1441e",
+              "text": "<p>Future versions of the system may include:</p>",
+              "children": [
+                {
+                  "id": "120",
+                  "guid": "569199d5-2439-44d3-9530-f64a0d06897e",
+                  "text": "<p>FR-1 Advanced reports and data analysis.</p>"
+                },
+                {
+                  "id": "121",
+                  "guid": "3c95df93-c6c9-4bf9-8100-bf4577ac5c80",
+                  "text": "<p>FR-2 More accurate demand forecasting.</p>"
+                },
+                {
+                  "id": "122",
+                  "guid": "fb0c90bc-96ed-47f9-a4f2-bb0aaccc2ba9",
+                  "text": "<p>FR-3 Support for additional community services.</p>"
+                },
+                {
+                  "id": "123",
+                  "guid": "fb1352a0-3ab6-4419-8b6b-4cffef5992ed",
+                  "text": "<p>FR-4 Improved volunteer reward and recognition programs.</p>"
+                },
+                {
+                  "id": "124",
+                  "guid": "314b9298-8892-4e66-884f-cab18946798a",
+                  "text": "<p>FR-5 Integration with other city or government systems.</p>"
+                },
+                {
+                  "id": "125",
+                  "guid": "525c6103-70cf-47c1-835e-09dc24186550",
+                  "text": "<p>FR-6 Additional features based on feedback from administrators and volunteers.</p>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "126",
+          "guid": "a86fb800-3103-4619-be1e-31977923e23e",
+          "heading": "Limitations and Exclusions",
+          "children": [
+            {
+              "id": "127",
+              "guid": "2c14f68e-0132-4e4d-9725-8cf36c1a5eed",
+              "text": "<p>The following items will be outside the scope of the initial system:</p>",
+              "children": [
+                {
+                  "id": "128",
+                  "guid": "7f1d93ba-074d-4d59-9b92-6f70a9bf5424",
+                  "text": "<p>LI-1 The VMS will not conduct police background checks itself. Instead, it will rely on the government’s external background-check system.</p>"
+                },
+                {
+                  "id": "129",
+                  "guid": "d1f3a15c-7eaf-4f77-9e6e-fbcafb1f7655",
+                  "text": "<p>LI-2 The system will not provide medical services.</p>"
+                },
+                {
+                  "id": "130",
+                  "guid": "e3a9567d-0c5f-4cae-9e22-656147448455",
+                  "text": "<p>LI-3 The system will not provide emergency services.</p>"
+                },
+                {
+                  "id": "131",
+                  "guid": "fdea4f73-1fc4-42ec-9194-1d1e9e2b10e2",
+                  "text": "<p>LI-4 The system will not replace teachers.</p>"
+                },
+                {
+                  "id": "132",
+                  "guid": "eca9d566-aefe-456a-91b9-00296a514673",
+                  "text": "<p>LI-5 The system will not replace existing online education platforms.</p>"
+                },
+                {
+                  "id": "133",
+                  "guid": "fd67e348-5160-48a7-b2b2-d4825c3ca4aa",
+                  "text": "<p>LI-6 The system cannot guarantee that every case will receive a volunteer because volunteer availability may be limited.</p>"
+                },
+                {
+                  "id": "134",
+                  "guid": "3d53ed46-4f17-4784-92b7-25a38cecc9e5",
+                  "text": "<p>LI-7 Volunteer services outside the main focus of senior support and student coaching will not be included in the initial release. Additional types of volunteer services may be considered for future releases.</p>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "135",
+          "guid": "254dc2ce-e83d-4814-9f5d-1676ed944cd6",
+          "heading": "Scope Representation",
+          "children": [
+            {
+              "id": "136",
+              "guid": "de3fa08c-f457-4ac0-9a6d-c74806154c02",
+              "text": "<p>The scope of the VMS is represented by a context diagram, an ecosystem map, a feature tree, and an event list.</p>"
+            },
+            {
+              "id": "137",
+              "guid": "1c6c6ba8-b466-4340-8849-527cd189e74c",
+              "heading": "Context Diagram",
+              "children": [
+                {
+                  "id": "138",
+                  "guid": "8f9b1287-9656-4f0d-9b76-46548ef5f5fe",
+                  "text": "<p>Figure 1: Context diagram of the Volunteer Management System. The context diagram shows the boundary of the VMS and the external entities that interact with it directly, together with the data that flows between them.</p>",
+                  "attachments": [
+                    "VMS-138_1_VMS_Context_Diagram (1).png"
+                  ],
+                  "history": [
+                    {
+                      "addedAttachment": "VMS-138_1_VMS_Context_Diagram (1).png",
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T05:36:10.262Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "139",
+                  "guid": "0c1010a2-c48d-4d45-8f64-5a0b85a88108",
+                  "text": "<p>Symbols used in the context diagram:</p>",
+                  "children": [
+                    {
+                      "id": "140",
+                      "guid": "bd9cfe5c-e8fb-4628-a0d3-617a4100f532",
+                      "text": "<p>Circle: the Volunteer Management System (the system being built). Everything inside the circle is in scope.</p>"
+                    },
+                    {
+                      "id": "141",
+                      "guid": "cc732eae-ca2f-4571-8223-1c0761b906de",
+                      "text": "<p>Rectangle: an external entity (a person, group, or system) that interacts directly with the VMS. External entities are outside the scope.</p>"
+                    },
+                    {
+                      "id": "142",
+                      "guid": "d761baaa-f29c-4755-882f-eb2e8565486c",
+                      "text": "<p>Labelled arrow: a data flow between the VMS and an external entity. The arrow shows the direction in which the data moves.</p>"
+                    }
+                  ]
+                },
+                {
+                  "id": "143",
+                  "guid": "8e473456-04eb-436c-9185-2e9d33dc430a",
+                  "text": "<p>The data flows in the context diagram are:</p>",
+                  "children": [
+                    {
+                      "id": "144",
+                      "guid": "35701866-cbdc-4c41-827d-e29ebd50c2bb",
+                      "text": "<p><strong>CD-1 Volunteer</strong><br><strong>To the VMS:</strong> Registration details, qualifications, availability, activity records<br><strong>From the VMS:</strong> Approval status, assignments, schedule changes, available promotions</p>"
+                    },
+                    {
+                      "id": "145",
+                      "guid": "4883cbe7-1045-42c2-95aa-270eb022f3e6",
+                      "text": "<p><strong>CD-2 City Administrator (Mayor’s Office staff)</strong><br><strong>To the VMS:</strong> Senior cases, approval and assignment decisions<br><strong>From the VMS:</strong> Volunteer matches, daily forecast of next week’s cases, shortage alerts, reports</p>"
+                    },
+                    {
+                      "id": "146",
+                      "guid": "ed97cae1-2e65-40a2-b0d0-7779d5e6a862",
+                      "text": "<p><strong>CD-3 Mayor</strong><br><strong>From the VMS:</strong> Summary reports on cases tracked, cases supported, and shortages</p>"
+                    },
+                    {
+                      "id": "147",
+                      "guid": "75ee25a2-4dfd-43e4-a167-1a337f62ae8e",
+                      "text": "<p><strong>CD-4 Senior Citizen</strong><br><strong>To the VMS:</strong> Request for assistance<br><strong>From the VMS:</strong> Assigned volunteer and visit or call schedule</p>"
+                    },
+                    {
+                      "id": "148",
+                      "guid": "ce903a5e-5fa5-4581-97da-36b7668dbcf1",
+                      "text": "<p><strong>CD-5 Elementary Education Administrator</strong><br><strong>To the VMS:</strong> Student coaching requests and minimum skill requirements<br><strong>From the VMS:</strong> Assigned qualified volunteers</p>"
+                    },
+                    {
+                      "id": "149",
+                      "guid": "cd8296b3-dbdc-4a3b-b3a4-32be3fd088e2",
+                      "text": "<p><strong>CD-6 Government Police Certificate System</strong><br><strong>To the VMS:</strong> Background check results<br><strong>From the VMS:</strong> Background check requests with volunteer data</p>"
+                    },
+                    {
+                      "id": "150",
+                      "guid": "d09dc00c-c339-4c48-b52f-3c1014fe9be2",
+                      "text": "<p><strong>CD-7 Local Business Sponsor</strong><br><strong>To the VMS:</strong> Promotions and discounts for volunteers<br><strong>From the VMS:</strong> Promotion redemption and volunteer participation summary</p>"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "151",
+              "guid": "b05d2cb7-69e9-420d-9ed2-1a458d8a7e7e",
+              "heading": "Ecosystem Map",
+              "children": [
+                {
+                  "id": "152",
+                  "guid": "e793af45-fc49-42c4-98e6-bf998a0f7f9c",
+                  "text": "<p>Figure 2: Ecosystem map of the Volunteer Management System. The ecosystem map shows the systems and parties that the VMS interacts with directly, and those it affects or depends on indirectly through them.</p>",
+                  "attachments": [
+                    "VMS-152_1_VMS_Ecosystem_Map.png"
+                  ],
+                  "history": [
+                    {
+                      "addedAttachment": "VMS-152_1_VMS_Ecosystem_Map.png",
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T05:36:36.285Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "153",
+                  "guid": "3a9a821b-99b5-414a-8872-71329034cd3f",
+                  "text": "<p>Symbols used in the ecosystem map:</p>",
+                  "children": [
+                    {
+                      "id": "154",
+                      "guid": "15633404-816d-4c03-a097-f27672ef19ad",
+                      "text": "<p>Dark blue rounded rectangle: the Volunteer Management System.</p>"
+                    },
+                    {
+                      "id": "155",
+                      "guid": "03e2350c-3d1f-43ff-abd4-f07d69f52bcd",
+                      "text": "<p>Yellow rectangle with solid border: an entity that interacts directly with the VMS.</p>"
+                    },
+                    {
+                      "id": "156",
+                      "guid": "dc1becbd-f339-46ea-9124-b865495be615",
+                      "text": "<p>Grey rectangle with dashed border: an entity that interacts with the VMS only indirectly, through another entity.</p>"
+                    },
+                    {
+                      "id": "157",
+                      "guid": "6656fc78-b592-470e-b715-46b9735df580",
+                      "text": "<p>Line with label: the information exchanged between two entities.</p>"
+                    }
+                  ]
+                },
+                {
+                  "id": "158",
+                  "guid": "6f174a10-69d4-463a-8126-b6741b70eb4b",
+                  "text": "<p>The relationships shown in the ecosystem map are:</p>",
+                  "children": [
+                    {
+                      "id": "159",
+                      "guid": "7206ae16-7d06-4e8b-a53f-27afcfe91ffc",
+                      "text": "<p>EM-1 Direct: the Government Police Certificate System exchanges background check requests and results with the VMS.</p>"
+                    },
+                    {
+                      "id": "160",
+                      "guid": "ebf3df5a-c758-4742-8207-56811320dd34",
+                      "text": "<p>EM-2 Indirect: the Police Records Database supplies criminal record data to the Government Police Certificate System, which then reports the result to the VMS.</p>"
+                    },
+                    {
+                      "id": "161",
+                      "guid": "b5b77692-50c2-4455-8a50-5218987c8b97",
+                      "text": "<p>EM-3 Direct: City Administrators manage cases, approvals, and assignments, and receive forecasts and alerts.</p>"
+                    },
+                    {
+                      "id": "162",
+                      "guid": "642ae87c-5cc4-4917-81bb-02bbd6ab4a4f",
+                      "text": "<p>EM-4 Indirect: the Mayor receives summary reports through the City Administrators.</p>"
+                    },
+                    {
+                      "id": "163",
+                      "guid": "4bc5303a-7b57-4da0-8d92-81251f16ee93",
+                      "text": "<p>EM-5 Direct: Volunteers register, update availability, and receive assignments and promotions.</p>"
+                    },
+                    {
+                      "id": "164",
+                      "guid": "2e1feeb3-3cb2-4070-be6b-7cde4b4de10b",
+                      "text": "<p>EM-6 Direct: Senior Citizens request assistance and receive volunteer calls and wellness education.</p>"
+                    },
+                    {
+                      "id": "165",
+                      "guid": "e24038bc-5924-4f1a-b37b-7f98fabae3ff",
+                      "text": "<p>EM-7 Direct: the Elementary Education Administrator submits coaching requests for students.</p>"
+                    },
+                    {
+                      "id": "166",
+                      "guid": "399399c8-deec-4838-983c-b29ce80096e8",
+                      "text": "<p>EM-8 Indirect: Elementary Students receive coaching from volunteers assigned through the VMS; the Elementary Education Administrator identifies the students who need coaching.</p>"
+                    },
+                    {
+                      "id": "167",
+                      "guid": "08188e40-1af6-4764-bd9d-47e335415e19",
+                      "text": "<p>EM-9 Indirect: the Online Teaching Services continue to teach students; volunteer coaching complements them.</p>"
+                    },
+                    {
+                      "id": "168",
+                      "guid": "66db8971-18cb-41ac-8420-c281fcf65f57",
+                      "text": "<p>EM-10 Direct: Local Business Sponsors submit promotions for volunteers.</p>"
+                    },
+                    {
+                      "id": "169",
+                      "guid": "4380e437-3552-43f5-8147-ec5d91bfd05f",
+                      "text": "<p>EM-11 Indirect: Downtown Shoppers and Local Shops benefit from increased business transactions.</p>"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "170",
+              "guid": "9491e7f6-9702-4eea-a557-19e771e64e51",
+              "heading": "Feature Tree",
+              "children": [
+                {
+                  "id": "171",
+                  "guid": "6555ea1c-9480-4e3d-92dc-3c183dbfcc3b",
+                  "text": "<p>Figure 3: Feature tree of the Volunteer Management System. The feature tree organizes the major features into two level-1 (L1) features, each broken down into level-2 (L2) sub-features.</p>",
+                  "attachments": [
+                    "VMS-171_1_VMS_Feature_Tree.png"
+                  ],
+                  "history": [
+                    {
+                      "addedAttachment": "VMS-171_1_VMS_Feature_Tree.png",
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-07T05:36:54.208Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "172",
+                  "guid": "850fcfe2-4c40-4d4d-aafa-34ddf3d30e86",
+                  "text": "<p>Symbols used in the feature tree:</p>",
+                  "children": [
+                    {
+                      "id": "173",
+                      "guid": "c3a9d3ca-f0c8-4d6e-bd4e-4720f59a9c36",
+                      "text": "<p>Thick black horizontal line: the Volunteer Management System (the product).</p>"
+                    },
+                    {
+                      "id": "174",
+                      "guid": "640b1585-aced-4c84-a63a-faf1e7f7eea0",
+                      "text": "<p>Blue branch joining the main line: a level-1 (L1) feature.</p>"
+                    },
+                    {
+                      "id": "175",
+                      "guid": "cb8c3715-7f9c-4734-9d0f-fd677c1e5275",
+                      "text": "<p>Green sub-branch joining a blue branch: a level-2 (L2) sub-feature of that L1 feature.</p>"
+                    }
+                  ]
+                },
+                {
+                  "id": "176",
+                  "guid": "4a26aedb-b7b7-4dc0-9718-2df952020220",
+                  "text": "<p>L1 Volunteer Management: managing volunteers from registration to approval.</p>",
+                  "children": [
+                    {
+                      "id": "177",
+                      "guid": "3efb28c7-7ca3-4368-8f50-91e9df3f0e71",
+                      "text": "<p>L2 Volunteer Registration: volunteers register online with their personal details (FE-1).</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-93"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-93"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "178",
+                      "guid": "c50c38e2-f079-4968-9e75-d4157115c443",
+                      "text": "<p>L2 Background-Check Tracking: send volunteer data to the government system and track whether the police certificate is pending or completed (FE-4).</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-96"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-96"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "179",
+                      "guid": "1dbcaf16-1344-4fd9-aac4-6eb7ddfa2e6d",
+                      "text": "<p>L2 Qualification and Availability Tracking: record each volunteer’s skills, education level, and available times (FE-2, FE-3).</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-94",
+                          "VMS-95"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-94",
+                              "VMS-95"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "180",
+                  "guid": "734872fd-160c-4b63-9ca6-0e551919477e",
+                  "text": "<p>L1 Case and Assignment Management: managing the people who need help and assigning volunteers to them.</p>",
+                  "children": [
+                    {
+                      "id": "181",
+                      "guid": "31ecc911-716d-4eda-ba12-0446b6657710",
+                      "text": "<p>L2 Case Management: record senior and student cases that need support (FE-5).</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-97"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-97"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "182",
+                      "guid": "79ad798d-56c4-40a7-988b-ee6e4bee68a5",
+                      "text": "<p>L2 Volunteer Matching and Assignment: match qualified, available volunteers to cases and assign them (FE-6, FE-7).</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-98",
+                          "VMS-99"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-98",
+                              "VMS-99"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "183",
+                      "guid": "5c841041-33e3-4602-b68e-819d88a47dd8",
+                      "text": "<p>L2 Demand Forecasting and Notifications: forecast next week’s cases daily and alert staff to possible shortages (FE-9, FE-10).</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-101",
+                          "VMS-102"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-101",
+                              "VMS-102"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "184",
+              "guid": "b60e65b0-e2e8-4a47-be05-b59aa77bc8ae",
+              "heading": "Event List",
+              "children": [
+                {
+                  "id": "185",
+                  "guid": "53a951be-4758-4832-836b-fc14de6d4ef2",
+                  "text": "<p>The following events trigger behavior in the VMS:</p>",
+                  "children": [
+                    {
+                      "id": "186",
+                      "guid": "cdd547e6-5294-4197-8d88-38d84fe9e388",
+                      "text": "<p><strong>EV-1 Volunteer submits registration</strong><br><strong>Event type:</strong> User event<br><strong>Description:</strong> A new volunteer fills in the online registration form.<br><strong>System behavior:</strong> Stores the volunteer profile as pending and sends a background check request to the government system.</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-93",
+                          "VMS-96"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-93",
+                              "VMS-96"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "187",
+                      "guid": "27e09f7d-ed6c-477b-aade-e9e76b2d6f26",
+                      "text": "<p><strong>EV-2 Background check result received</strong><br><strong>Event type:</strong> Signal event<br><strong>Description:</strong> The government police certificate system returns a volunteer’s result.<br><strong>System behavior:</strong> Updates the volunteer’s status to approved or rejected and notifies the volunteer and the administrator.</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-96",
+                          "VMS-102"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-96",
+                              "VMS-102"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "188",
+                      "guid": "ec5f3845-f93e-42ab-b455-a8000eef1dce",
+                      "text": "<p><strong>EV-3 New case reported</strong><br><strong>Event type:</strong> User event<br><strong>Description:</strong> An administrator records a senior case, or the education administrator submits a student coaching request.<br><strong>System behavior:</strong> Records the case and suggests qualified, available volunteers for assignment.</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-97",
+                          "VMS-98"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-97",
+                              "VMS-98"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "189",
+                      "guid": "521c43e7-8956-4dd5-8878-080b43507b17",
+                      "text": "<p><strong>EV-4 Administrator assigns a volunteer</strong><br><strong>Event type:</strong> User event<br><strong>Description:</strong> An administrator confirms a volunteer for a case.<br><strong>System behavior:</strong> Records the assignment and notifies the volunteer of the details and schedule.</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-99",
+                          "VMS-102"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-99",
+                              "VMS-102"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "190",
+                      "guid": "814a3ecd-70c7-4c8e-8c88-c1695cfefbec",
+                      "text": "<p><strong>EV-5 Daily forecast time reached</strong><br><strong>Event type:</strong> Temporal event<br><strong>Description:</strong> Each day at a set time.<br><strong>System behavior:</strong> Calculates the forecasted cases for the next week and sends the forecast to the administrators.</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-101",
+                          "VMS-102"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-101",
+                              "VMS-102"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "191",
+                      "guid": "b4e60b31-c592-4061-9125-7fa3afa6059a",
+                      "text": "<p><strong>EV-6 Case not assigned within three days</strong><br><strong>Event type:</strong> Temporal event<br><strong>Description:</strong> A reported case has had no volunteer assigned for three days.<br><strong>System behavior:</strong> Records a shortage and sends an alert to the administrators.</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-101",
+                          "VMS-102"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-101",
+                              "VMS-102"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "192",
+                      "guid": "3223149d-74f2-4344-8f1c-ca8f38bf80ad",
+                      "text": "<p><strong>EV-7 Sponsor submits a promotion</strong><br><strong>Event type:</strong> User event<br><strong>Description:</strong> A local business enters a new promotion for volunteers.<br><strong>System behavior:</strong> Adds the promotion to the list volunteers can view and redeem.</p>",
+                      "links": {
+                        "reference": [
+                          "VMS-103"
+                        ]
+                      },
+                      "history": [
+                        {
+                          "addedLink": {
+                            "target": [
+                              "VMS-103"
+                            ],
+                            "type": "reference"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00758528@mytru.ca",
+                            "name": "T00758528"
+                          },
+                          "changedOn": "2026-12-07T06:53:13.920Z"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "193",
+      "guid": "0f0a0146-0559-421d-b811-62b8c0dad33a",
+      "heading": "Business Context",
+      "children": [
+        {
+          "id": "194",
+          "guid": "3947d9ef-e375-47e3-a850-80b8b2b4133b",
+          "text": "<p>The main issues with the current process are that it is slow and its data is often inaccurate. The Mayor is concerned about unexpected volunteer shortages, which currently happen many times a year. The elementary education administrator is concerned that young students with special cases need more coaching than the city’s teachers can provide, and that volunteers who coach them must have the minimum educational skills. The new system will be faster and more accurate. Within the first year, it should track 60% of senior cases and provide volunteer support to 85% of reported cases, with volunteers assigned within three days. Daily forecasts of the next week’s cases will help prevent shortages.</p>"
+        },
+        {
+          "id": "195",
+          "guid": "441a2aaa-ae28-4ce7-b76c-8e19e6669ba1",
+          "text": "<p>The major customer groups are seniors, elementary students, volunteers, and local businesses. Seniors are the most at-risk group and need regular support. Students with special cases need extra coaching. Local businesses are expected to benefit from a lower crime rate and a 10% increase in business transactions. Management’s priorities are rebuilding the volunteer base, providing a system that is simple and efficient, and making sure seniors and students receive help quickly.</p>"
+        },
+        {
+          "id": "196",
+          "guid": "4888cf80-ec58-4dc0-9dbe-452e5965d21e",
+          "heading": "Stakeholder Profiles",
+          "children": [
+            {
+              "id": "197",
+              "guid": "e4f2577b-4ace-423d-8917-321d670e1129",
+              "text": "<p>The stakeholders of the VMS include its sponsors (the Mayor and local business sponsors), its user classes (city administrators, volunteers, and the elementary education administrator), the people who benefit from its services (seniors and students), and the external government system it depends on.</p>"
+            },
+            {
+              "id": "198",
+              "guid": "b07f18e3-c2f9-4e96-bfa6-3633a3f37831",
+              "text": "<p>The stakeholder profiles are:</p>",
+              "children": [
+                {
+                  "id": "199",
+                  "guid": "413c8bd6-aee3-41dd-b93d-9feca5930be2",
+                  "text": "<p><strong>SH-1 Mayor</strong><br><strong>Type:</strong> Sponsor<br><strong>Roles:</strong> Project sponsor; approves funding and direction<br><strong>Interests:</strong> Rebuilding the volunteer base and better planning<br><strong>Influence:</strong> High: approves the project<br><strong>Needs:</strong> Accurate reports on cases and volunteers<br><strong>Concerns:</strong> Unexpected volunteer shortages<br><strong>Value and benefits:</strong> Accurate data for planning, daily forecasts, fewer than two shortages per year</p>"
+                },
+                {
+                  "id": "200",
+                  "guid": "51229788-81cb-4f75-8d23-672492667a65",
+                  "text": "<p><strong>SH-2 City administrators (Mayor’s Office staff)</strong><br><strong>Type:</strong> User class (primary)<br><strong>Roles:</strong> Register, approve, and assign volunteers; record cases<br><strong>Interests:</strong> Less manual work<br><strong>Influence:</strong> High: daily users<br><strong>Needs:</strong> An easy system with accurate data and alerts<br><strong>Concerns:</strong> Learning a new system<br><strong>Value and benefits:</strong> Automation of manual tasks, assignment time reduced from about two weeks to three days</p>"
+                },
+                {
+                  "id": "201",
+                  "guid": "5dccee70-e72b-4d1f-aaa2-adf9b1616cb1",
+                  "text": "<p><strong>SH-3 Volunteers</strong><br><strong>Type:</strong> User class<br><strong>Roles:</strong> Provide calls, wellness education, and coaching<br><strong>Interests:</strong> Helping the community; incentives<br><strong>Influence:</strong> Medium: the system depends on them<br><strong>Needs:</strong> A simple way to register and see assignments<br><strong>Concerns:</strong> Long approval wait; not being able to help<br><strong>Value and benefits:</strong> Approval within about 48 hours, clear assignments, promotions from sponsors</p>"
+                },
+                {
+                  "id": "202",
+                  "guid": "7c5d457e-6e62-40a5-8e63-4b5f6b392348",
+                  "text": "<p><strong>SH-4 Elementary education administrator</strong><br><strong>Type:</strong> User class<br><strong>Roles:</strong> Submits coaching requests for students<br><strong>Interests:</strong> Better support for students with special cases<br><strong>Influence:</strong> Medium<br><strong>Needs:</strong> Volunteers with the minimum educational skills<br><strong>Concerns:</strong> Volunteers not qualified to coach<br><strong>Value and benefits:</strong> Access to verified, qualified volunteers</p>"
+                },
+                {
+                  "id": "203",
+                  "guid": "060448f6-f6e9-4aa9-bd6b-b1737a54628c",
+                  "text": "<p><strong>SH-5 Senior citizens</strong><br><strong>Type:</strong> Customer (beneficiary)<br><strong>Roles:</strong> Receive daily calls and wellness education<br><strong>Interests:</strong> Regular, dependable help<br><strong>Influence:</strong> Low<br><strong>Needs:</strong> Help within three days<br><strong>Concerns:</strong> Not receiving help when needed<br><strong>Value and benefits:</strong> Faster support and regular contact</p>"
+                },
+                {
+                  "id": "204",
+                  "guid": "8d916371-3f7a-4904-a985-19fa206e19e4",
+                  "text": "<p><strong>SH-6 Elementary students and parents</strong><br><strong>Type:</strong> Customer (beneficiary)<br><strong>Roles:</strong> Receive additional coaching<br><strong>Interests:</strong> Academic help<br><strong>Influence:</strong> Low<br><strong>Needs:</strong> Reliable, qualified coaches<br><strong>Concerns:</strong> Unsuitable or inconsistent support<br><strong>Value and benefits:</strong> Extra coaching beyond limited teacher capacity</p>"
+                },
+                {
+                  "id": "205",
+                  "guid": "7f04b12a-1d49-41d9-a5ce-03b88e49d4a6",
+                  "text": "<p><strong>SH-7 Local business sponsors</strong><br><strong>Type:</strong> Sponsor<br><strong>Roles:</strong> Provide promotions for volunteers<br><strong>Interests:</strong> More customers and a safer community<br><strong>Influence:</strong> Medium<br><strong>Needs:</strong> Recognition and customer traffic<br><strong>Concerns:</strong> Not getting value back from promotions<br><strong>Value and benefits:</strong> Lower crime rate and a 10% increase in business transactions</p>"
+                },
+                {
+                  "id": "206",
+                  "guid": "59c8a043-7a52-47d7-bfa9-ff9290171025",
+                  "text": "<p><strong>SH-8 Government police certificate system</strong><br><strong>Type:</strong> External system<br><strong>Roles:</strong> Processes background checks<br><strong>Interests:</strong> Accurate, timely verification<br><strong>Influence:</strong> High: approval depends on it<br><strong>Needs:</strong> Correct volunteer data<br><strong>Concerns:</strong> Volume of requests<br><strong>Value and benefits:</strong> Replaces manual data submission with automated requests</p>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "207",
+          "guid": "63fc1e40-0b2e-4115-815d-6b786adc7e1c",
+          "heading": "Project Priorities",
+          "children": [
+            {
+              "id": "208",
+              "guid": "1e04d933-88ee-4fb1-9061-7e3057cebab2",
+              "text": "<p>The top priority is releasing a working system quickly with the core features, because the city urgently needs to reduce assignment delays. The release should line up with the government’s automated police certificate system, which is expected within the next few months. The team size and budget are fixed. Feature scope and quality can be adjusted within the ranges below.</p>",
+              "children": [
+                {
+                  "id": "209",
+                  "guid": "675b1135-93cb-4b38-a83d-b71e7b448bac",
+                  "text": "<p><strong>PP-1 Schedule</strong><br><strong>Driver:</strong> Release 1.0 available by [date], after the government’s automated police certificate system goes live; release 1.1 by [date]</p>"
+                },
+                {
+                  "id": "210",
+                  "guid": "a8152de1-e256-46bf-a3b8-662c9d6e689e",
+                  "text": "<p><strong>PP-2 Features</strong><br><strong>Degree of Freedom:</strong> 80–90% of high-priority features must be in release 1.0; the rest can move to 1.1</p>"
+                },
+                {
+                  "id": "211",
+                  "guid": "69a4dba4-11f2-49ff-90d4-565376a44d8e",
+                  "text": "<p><strong>PP-3 Quality</strong><br><strong>Degree of Freedom:</strong> 90–95% of user acceptance tests must pass for release 1.0, and 95–98% for release 1.1</p>"
+                },
+                {
+                  "id": "212",
+                  "guid": "527fb267-5410-4cf8-9d5e-bf8f62b58144",
+                  "text": "<p><strong>PP-4 Staff</strong><br><strong>Constraint:</strong> Maximum team size is 3 developers (Sulav, Mahdi, Jaydin)</p>"
+                },
+                {
+                  "id": "213",
+                  "guid": "9ab405df-d65c-42ee-9d8c-8c2081b7b7f1",
+                  "text": "<p><strong>PP-5 Cost</strong><br><strong>Constraint:</strong> Budget of $[amount], funded by the city and local business sponsors</p>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "214",
+          "guid": "6fbd85f9-b149-4c40-ade7-3753b839c32f",
+          "heading": "Deployment Considerations",
+          "children": [
+            {
+              "id": "215",
+              "guid": "7d77931b-c046-48cc-a9b8-a0d34e2f8faf",
+              "text": "<p>The following must be in place for an effective deployment:</p>",
+              "children": [
+                {
+                  "id": "216",
+                  "guid": "35cfeac0-134f-4e83-bf4a-9ea222819dce",
+                  "text": "<p>User access: The VMS will be a web-based system that works on computers and mobile devices. All users are in Kamloops, in the same time zone. There will be three user roles: administrators (full access), volunteers (their own profile and assignments), and the elementary education administrator (submits coaching requests and views assigned volunteers). Volunteers must pass a police certificate check, processed by the government system within 48 hours, before they can receive assignments.</p>"
+                },
+                {
+                  "id": "217",
+                  "guid": "855c2e65-8813-4f54-919f-66b6ed010357",
+                  "text": "<p>Infrastructure: The system will be hosted on secure servers managed by the city or an approved cloud provider. It needs reliable internet access, secure storage for personal information, and a connection to the government’s police certificate system.</p>"
+                },
+                {
+                  "id": "218",
+                  "guid": "9540f147-2ba4-4b8a-b6b4-b1c660d1518c",
+                  "text": "<p>Data migration: Existing volunteer and case records from the current manual process will be checked, cleaned, and imported into the VMS before launch.</p>"
+                },
+                {
+                  "id": "219",
+                  "guid": "dd7edd58-7036-4804-8933-c20ec4d9c128",
+                  "text": "<p>Training and rollout: Administrators will receive hands-on training and a user guide, and volunteers will receive a short online tutorial. A test period with a small group of staff and volunteers will be run before full launch, and the software team will fix problems found during that period. After launch, the software team will continue to provide support and make changes where needed.</p>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "attributes": {
+  },
+  "templateColumns": {
+    "38811ca7-5b72-4a32-82a1-2862103acb25": {
+      "label": "references",
+      "template": "<!-- level 1 begin -->\n{{#if (hasOutlinks \"reference\")}}\n  <ul>\n{{/if}}\n{{#eachOutlinkWith type=\"reference\"}}\n  <li>\n    <span>{{#hyperlink}}{{docObjId}}{{/hyperlink}}</span>\n    <span>{{shortDescription maxLength=60}}</span>\n  </li>\n{{/eachOutlinkWith}}\n{{#if (hasOutlinks \"reference\")}}\n  </ul>\n{{/if}}\n<!-- level 1 end -->\n"
+    },
+    "7d3bd904-356b-47f3-bd04-62ad4c719f18": {
+      "label": "referenced by",
+      "template": "<!-- level 1 begin -->\n{{#if (hasInlinks \"reference\")}}\n  <ul>\n{{/if}}\n{{#eachInlinkWith type=\"reference\"}}\n  <li>\n    <span>{{#hyperlink}}{{docObjId}}{{/hyperlink}}</span>\n    <span>{{shortDescription maxLength=60}}</span>\n  </li>\n{{/eachInlinkWith}}\n{{#if (hasInlinks \"reference\")}}\n  </ul>\n{{/if}}\n<!-- level 1 end -->\n"
+    },
+    "86075a5a-63bb-4c18-9fec-c7ee54297810": {
+      "label": "satisfies",
+      "template": "<!-- level 1 begin -->\n{{#if (hasOutlinks \"satisfaction\")}}\n  <ul>\n{{/if}}\n{{#eachOutlinkWith type=\"satisfaction\"}}\n  <li>\n    <span>{{#hyperlink}}{{docObjId}}{{/hyperlink}}</span>\n    <span>{{shortDescription maxLength=60}}</span>\n  </li>\n{{/eachOutlinkWith}}\n{{#if (hasOutlinks \"satisfaction\")}}\n  </ul>\n{{/if}}\n<!-- level 1 end -->\n"
+    },
+    "f4d1b42c-3df1-4ced-aa29-f51712feff20": {
+      "label": "satisfied by",
+      "template": "<!-- level 1 begin -->\n{{#if (hasInlinks \"satisfaction\")}}\n  <ul>\n{{/if}}\n{{#eachInlinkWith type=\"satisfaction\"}}\n  <li>\n    <span>{{#hyperlink}}{{docObjId}}{{/hyperlink}}</span>\n    <span>{{shortDescription maxLength=60}}</span>\n  </li>\n{{/eachInlinkWith}}\n{{#if (hasInlinks \"satisfaction\")}}\n  </ul>\n{{/if}}\n<!-- level 1 end -->\n"
+    }
+  },
+  "views": {
+    "Primary": {
+      "columns": [
+        {
+          "columnId": "id",
+          "width": 65
+        },
+        {
+          "columnId": "description",
+          "width": 500
+        }
+      ],
+      "default": true
+    }
+  },
+  "metadata": {
+    "format": "2.22"
+  }
+}
