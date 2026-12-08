@@ -9,7 +9,7 @@
     "email": "t00758528@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-12-08T21:09:18.619Z",
+  "lastChangedOn": "2026-12-08T21:15:23.617Z",
   "lastChangedBy": {
     "name": "T00737402",
     "email": "t00737402@mytru.ca",
@@ -64,7 +64,20 @@
         {
           "id": "11",
           "guid": "474c3282-bb2e-48e8-9f7e-807565bb7bd0",
-          "text": "<table><thead><tr><th>Name</th><th>Date</th><th>Reason For Changes</th><th>Version</th></tr></thead><tbody><tr><td>Sulav</td><td>Oct 1</td><td>Importing from docs</td><td>1</td></tr><tr><td>Jaydin</td><td>Oct 1</td><td>Added part 3 from doc 2</td><td>2</td></tr><tr><td>Mahdi</td><td>Oct 1</td><td>Added parts from docs 3</td><td>3</td></tr><tr><td>Jaydin</td><td>Oct 20</td><td>Corrected based on feedback from assignment 1</td><td>4</td></tr><tr><td>[Name]</td><td>Dec 6</td><td>Revised to meet the Vision and Scope template and all Assignment 1 questions</td><td>5</td></tr></tbody></table>"
+          "text": "<table><thead><tr><th>Name</th><th>Date</th><th>Reason For Changes</th><th>Version</th></tr></thead><tbody><tr><td>Sulav</td><td>Oct 1</td><td>Importing from docs</td><td>1</td></tr><tr><td>Jaydin</td><td>Oct 1</td><td>Added part 3 from doc 2</td><td>2</td></tr><tr><td>Mahdi</td><td>Oct 1</td><td>Added parts from docs 3</td><td>3</td></tr><tr><td>Jaydin</td><td>Oct 20</td><td>Corrected based on feedback from assignment 1</td><td>4</td></tr><tr><td>Mahdi</td><td>Dec 6</td><td>Revised to meet the Vision and Scope template and all Assignment 1 questions</td><td>5</td></tr><tr><td>Jaydin</td><td>Dec 8</td><td>Looked over and cleaned up document</td><td>6</td></tr></tbody></table>",
+          "history": [
+            {
+              "attributesChanged": {
+                "text": "<table><thead><tr><th>Name</th><th>Date</th><th>Reason For Changes</th><th>Version</th></tr></thead><tbody><tr><td>Sulav</td><td>Oct 1</td><td>Importing from docs</td><td>1</td></tr><tr><td>Jaydin</td><td>Oct 1</td><td>Added part 3 from doc 2</td><td>2</td></tr><tr><td>Mahdi</td><td>Oct 1</td><td>Added parts from docs 3</td><td>3</td></tr><tr><td>Jaydin</td><td>Oct 20</td><td>Corrected based on feedback from assignment 1</td><td>4</td></tr><tr><td>[Name]</td><td>Dec 6</td><td>Revised to meet the Vision and Scope template and all Assignment 1 questions</td><td>5</td></tr></tbody></table>"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00737402@mytru.ca",
+                "name": "T00737402"
+              },
+              "changedOn": "2026-12-08T21:15:23.617Z"
+            }
+          ]
         }
       ]
     },
