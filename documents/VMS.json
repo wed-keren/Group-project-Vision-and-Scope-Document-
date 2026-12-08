@@ -2,14 +2,14 @@
   "id": "VMS",
   "guid": "556dfa50-243c-4bb2-ba1d-c8424c5046e9",
   "name": "VOLUNTEER MANAGEMENT SYSTEM",
-  "lastId": 219,
+  "lastId": 222,
   "createdOn": "2026-12-07T05:19:17.461Z",
   "createdBy": {
     "name": "T00758528",
     "email": "t00758528@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-12-08T21:15:23.617Z",
+  "lastChangedOn": "2026-12-08T22:02:34.219Z",
   "lastChangedBy": {
     "name": "T00737402",
     "email": "t00737402@mytru.ca",
@@ -1513,7 +1513,6 @@
                 {
                   "id": "138",
                   "guid": "8f9b1287-9656-4f0d-9b76-46548ef5f5fe",
-                  "text": "<p>Figure 1: Context diagram of the Volunteer Management System. The context diagram shows the boundary of the VMS and the external entities that interact with it directly, together with the data that flows between them.</p>",
                   "attachments": [
                     "VMS-138_1_VMS_Context_Diagram (1).png"
                   ],
@@ -1526,6 +1525,46 @@
                         "name": "T00758528"
                       },
                       "changedOn": "2026-12-07T05:36:10.262Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Figure 1: Context diagram of the Volunteer Management System. The context diagram shows the boundary of the VMS and the external entities that interact with it directly, together with the data that flows between them.</p>"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00737402@mytru.ca",
+                        "name": "T00737402"
+                      },
+                      "changedOn": "2026-12-08T22:02:07.643Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "220",
+                  "guid": "4d186195-873e-4d0f-ab09-7543d420c6a1",
+                  "text": "<p>Figure 1: Context diagram of the Volunteer Management System. The context diagram shows the boundary of the VMS and the external entities that interact with it directly, together with the data that flows between them.</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "137",
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00737402@mytru.ca",
+                        "name": "T00737402"
+                      },
+                      "changedOn": "2026-12-08T22:02:11.827Z",
+                      "docId": "VMS",
+                      "structureAction": "Create"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00737402@mytru.ca",
+                        "name": "T00737402"
+                      },
+                      "changedOn": "2026-12-08T22:02:11.827Z"
                     }
                   ]
                 },
@@ -1603,7 +1642,6 @@
                 {
                   "id": "152",
                   "guid": "e793af45-fc49-42c4-98e6-bf998a0f7f9c",
-                  "text": "<p>Figure 2: Ecosystem map of the Volunteer Management System. The ecosystem map shows the systems and parties that the VMS interacts with directly, and those it affects or depends on indirectly through them.</p>",
                   "attachments": [
                     "VMS-152_1_VMS_Ecosystem_Map.png"
                   ],
@@ -1616,6 +1654,46 @@
                         "name": "T00758528"
                       },
                       "changedOn": "2026-12-07T05:36:36.285Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Figure 2: Ecosystem map of the Volunteer Management System. The ecosystem map shows the systems and parties that the VMS interacts with directly, and those it affects or depends on indirectly through them.</p>"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00737402@mytru.ca",
+                        "name": "T00737402"
+                      },
+                      "changedOn": "2026-12-08T22:02:17.991Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "221",
+                  "guid": "5cac0745-7b83-4efe-849b-f21a4cb4740a",
+                  "text": "<p>Figure 2: Ecosystem map of the Volunteer Management System. The ecosystem map shows the systems and parties that the VMS interacts with directly, and those it affects or depends on indirectly through them.</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "151",
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00737402@mytru.ca",
+                        "name": "T00737402"
+                      },
+                      "changedOn": "2026-12-08T22:02:21.930Z",
+                      "docId": "VMS",
+                      "structureAction": "Create"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00737402@mytru.ca",
+                        "name": "T00737402"
+                      },
+                      "changedOn": "2026-12-08T22:02:21.930Z"
                     }
                   ]
                 },
@@ -1718,7 +1796,6 @@
                 {
                   "id": "171",
                   "guid": "6555ea1c-9480-4e3d-92dc-3c183dbfcc3b",
-                  "text": "<p>Figure 3: Feature tree of the Volunteer Management System. The feature tree organizes the major features into two level-1 (L1) features, each broken down into level-2 (L2) sub-features.</p>",
                   "attachments": [
                     "VMS-171_1_VMS_Feature_Tree.png"
                   ],
@@ -1731,6 +1808,46 @@
                         "name": "T00758528"
                       },
                       "changedOn": "2026-12-07T05:36:54.208Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Figure 3: Feature tree of the Volunteer Management System. The feature tree organizes the major features into two level-1 (L1) features, each broken down into level-2 (L2) sub-features.</p>"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00737402@mytru.ca",
+                        "name": "T00737402"
+                      },
+                      "changedOn": "2026-12-08T22:02:27.875Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "222",
+                  "guid": "6a6bfdc1-f6c7-452c-bf16-b4ca42d5cd43",
+                  "text": "<p>Figure 3: Feature tree of the Volunteer Management System. The feature tree organizes the major features into two level-1 (L1) features, each broken down into level-2 (L2) sub-features.</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "170",
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00737402@mytru.ca",
+                        "name": "T00737402"
+                      },
+                      "changedOn": "2026-12-08T22:02:34.219Z",
+                      "docId": "VMS",
+                      "structureAction": "Create"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00737402@mytru.ca",
+                        "name": "T00737402"
+                      },
+                      "changedOn": "2026-12-08T22:02:34.219Z"
                     }
                   ]
                 },
