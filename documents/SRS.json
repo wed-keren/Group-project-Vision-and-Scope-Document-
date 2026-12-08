@@ -2,14 +2,14 @@
   "id": "SRS",
   "guid": "1faf04aa-cf9c-4de9-b2b8-d8d484216931",
   "name": "Software Requirements Specification",
-  "lastId": 804,
+  "lastId": 926,
   "createdOn": "2026-12-07T05:39:14.639Z",
   "createdBy": {
     "name": "T00758528",
     "email": "t00758528@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-12-07T07:25:04.014Z",
+  "lastChangedOn": "2026-12-08T22:02:04.329Z",
   "lastChangedBy": {
     "name": "T00758528",
     "email": "t00758528@mytru.ca",
@@ -172,7 +172,20 @@
             {
               "id": "24",
               "guid": "9a46b0b8-7075-4ac3-930a-17d9e55f9720",
-              "text": "<p>Sections are numbered following the SRS template. Each requirement is stored as a separate object so it can be traced individually. “Shall” indicates a mandatory requirement; “should” indicates a recommended requirement. Items marked “(Proposed)” are recommendations not yet confirmed by stakeholders.</p>"
+              "text": "<p>“Shall” indicates a mandatory requirement; “should” indicates a recommended requirement. Items marked “(Proposed)” are recommendations not yet confirmed by stakeholders.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "text": "<p>Sections are numbered following the SRS template. Each requirement is stored as a separate object so it can be traced individually. “Shall” indicates a mandatory requirement; “should” indicates a recommended requirement. Items marked “(Proposed)” are recommendations not yet confirmed by stakeholders.</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-08T21:13:59.333Z"
+                }
+              ]
             },
             {
               "id": "25",
@@ -246,17 +259,25 @@
             {
               "id": "38",
               "guid": "287bcea4-b97b-4a44-9e8f-a24e9e6963d9",
-              "text": "<p>The VMS is a web-based application for the City of Kamloops that coordinates volunteers who support senior people and, in a later release, students. It allows SPCC employees to record senior people’s requests received by telephone, lets volunteers register and record their activities, and lets volunteer administrators screen, approve, assign and monitor volunteers and plan for upcoming demand.</p>"
+              "text": "<p>The VMS is a web based application for the City of Kamloops that coordinates volunteers who support senior people and, in a later release, students. It allows SPCC employees to record senior people’s requests received by telephone, lets volunteers register and record their activities, and lets volunteer administrators screen, approve, assign and monitor volunteers and plan for upcoming demand.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "text": "<p>The VMS is a web-based application for the City of Kamloops that coordinates volunteers who support senior people and, in a later release, students. It allows SPCC employees to record senior people’s requests received by telephone, lets volunteers register and record their activities, and lets volunteer administrators screen, approve, assign and monitor volunteers and plan for upcoming demand.</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-08T21:14:31.293Z"
+                }
+              ]
             },
             {
               "id": "39",
               "guid": "2adf7000-42d8-4704-aa09-555956c8e13a",
               "text": "<p>Release 1.0 focuses on senior people, the highest priority of the Mayor and the Ministry of Health. It supports the business objectives in the Vision and Scope Document: tracking at least 60% of senior cases in the city, providing volunteer support to at least 85% of reported cases, assigning volunteers within three days, and reducing unexpected volunteer shortages to fewer than two per year. Student support (school requests and student-peers) is planned for a later release. The full product vision is described in the Vision and Scope Document [REF-1] and is not repeated here.</p>",
-              "links": {
-                "reference": [
-                  "SRS-41"
-                ]
-              },
               "history": [
                 {
                   "addedLink": {
@@ -271,6 +292,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-07T06:47:09.959Z"
+                },
+                {
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-08T21:15:09.202Z",
+                  "removedLink": {
+                    "target": [
+                      "SRS-41"
+                    ],
+                    "type": "reference"
+                  }
                 }
               ]
             }
@@ -282,34 +317,80 @@
           "heading": "References",
           "children": [
             {
-              "id": "41",
-              "guid": "ad32b601-24dd-4848-a074-30b7151ba559",
-              "text": "<p>REF-1 Sulav, Mahdi, Jaydin. Vision and Scope Document for Volunteer Management System, version 1.0, 2026/10/20. SENG 3130 team project, stored in the team ReqView project.</p>"
-            },
-            {
               "id": "42",
               "guid": "3bb76834-060f-4760-9d07-613de3533bcb",
-              "text": "<p>REF-2 SENG 3130 Assignment 1 – Vision and Scope Document (interview with the Mayor). Course website.</p>"
+              "text": "<p>REF-1 SENG 3130 Assignment 1 – Vision and Scope Document (interview with the Mayor).</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "text": "<p>REF-2 SENG 3130 Assignment 1 – Vision and Scope Document (interview with the Mayor). Course website.</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-08T21:15:18.085Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>REF-1 SENG 3130 Assignment 1 – Vision and Scope Document (interview with the Mayor). Course website.</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-08T21:17:36.735Z"
+                }
+              ]
             },
             {
               "id": "43",
               "guid": "f6af9fa8-1953-4012-8e3e-5a01dcabc9ff",
-              "text": "<p>REF-3 SENG 3130 Assignment 2 – User Requirement Document (interviews with the Senior People champion, the Volunteers subject matter expert, and the Volunteer Administrators champion). Course website.</p>"
-            },
-            {
-              "id": "44",
-              "guid": "0d3f6f77-6ae6-4144-992d-5279151e2718",
-              "text": "<p>REF-4 Software Requirements Specification template and Use Case template, SENG 3130. Course website.</p>"
+              "text": "<p>REF-2 SENG 3130 Assignment 2 – User Requirement Document (interviews with the Senior People champion, the Volunteers subject matter expert, and the Volunteer Administrators champion).</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "text": "<p>REF-3 SENG 3130 Assignment 2 – User Requirement Document (interviews with the Senior People champion, the Volunteers subject matter expert, and the Volunteer Administrators champion). Course website.</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-08T21:15:22.596Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>REF-2 SENG 3130 Assignment 2 – User Requirement Document (interviews with the Senior People champion, the Volunteers subject matter expert, and the Volunteer Administrators champion). Course website.</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-08T21:17:48.384Z"
+                }
+              ]
             },
             {
               "id": "45",
               "guid": "795a49e1-4605-42e5-914a-59bc547e12c6",
-              "text": "<p>REF-5 Wiegers, K. and Beatty, J. Software Requirements, 3rd edition. Microsoft Press, 2013.</p>"
-            },
-            {
-              "id": "46",
-              "guid": "03be6b0c-6a7b-4780-b00e-895c275aad0f",
-              "text": "<p>REF-6 W3C. Web Content Accessibility Guidelines (WCAG) 2.1. https://www.w3.org/TR/WCAG21/</p>"
+              "text": "<p>REF-4 Wiegers, K. and Beatty, J. Software Requirements, 3rd edition. Microsoft Press, 2013.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "text": "<p>REF-5 Wiegers, K. and Beatty, J. Software Requirements, 3rd edition. Microsoft Press, 2013.</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-08T21:15:34.629Z"
+                }
+              ]
             }
           ]
         }
@@ -323,7 +404,20 @@
         {
           "id": "48",
           "guid": "2cc8993e-435d-48ab-b361-ab6633be3075",
-          "text": "<p>This section gives a high-level overview of the VMS, the environment it will be used in, its users and actors, its use cases, and known constraints, assumptions and dependencies.</p>"
+          "text": "<p>This section gives a high level overview of the VMS, the environment it will be used in, its users and actors, its use cases, and known constraints, assumptions and dependencies.</p>",
+          "history": [
+            {
+              "attributesChanged": {
+                "text": "<p>This section gives a high-level overview of the VMS, the environment it will be used in, its users and actors, its use cases, and known constraints, assumptions and dependencies.</p>"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00758528@mytru.ca",
+                "name": "T00758528"
+              },
+              "changedOn": "2026-12-08T21:18:03.169Z"
+            }
+          ]
         },
         {
           "id": "49",
@@ -720,1271 +814,273 @@
               "heading": "Use Case Details",
               "children": [
                 {
-                  "id": "114",
-                  "guid": "6e790be2-11e7-452a-bc4e-28c9d3bbed44",
-                  "text": "<p>The following use cases are documented with the use case template. UC-1, UC-2 and UC-3 answer Assignment 2 questions 5, 6 and 7; UC-4 is also detailed because it is the main entry point for senior cases.</p>",
-                  "links": {
-                    "reference": [
-                      "SRS-90",
-                      "SRS-91",
-                      "SRS-92",
-                      "SRS-93"
-                    ]
-                  },
-                  "history": [
+                  "id": "874",
+                  "guid": "561f34a5-ce81-470f-876a-41269f261387",
+                  "heading": "Use Case 1: Create New Senior Profile",
+                  "children": [
                     {
-                      "addedLink": {
-                        "target": [
-                          "SRS-90",
-                          "SRS-91",
-                          "SRS-92",
-                          "SRS-93"
-                        ],
-                        "type": "reference"
-                      },
-                      "changedBy": {
-                        "company": "Thompson Rivers University",
-                        "email": "t00758528@mytru.ca",
-                        "name": "T00758528"
-                      },
-                      "changedOn": "2026-12-07T06:47:09.959Z"
+                      "id": "875",
+                      "guid": "cd06b708-6de5-4eda-b33f-662ca9fe9185",
+                      "text": "<table style=\"width:444.0pt;\"><tbody><tr><td style=\"width:1.5in;\"><p style=\"text-align:right;\"><span style=\"color:black;\">ID and Name:</span></p></td><td style=\"width:336.0pt;\"><p><span style=\"color:black;\"><span> </span></span><span style=\"color:#0D0D0D;\">UC-1: Create New Senior Profile</span></p></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "876",
+                      "guid": "fecd6c58-6a5e-452e-bacc-44fc8a684410",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Author:</p></td><td style=\"vertical-align: top; width: 107.25pt;\"><p>&nbsp;Employee</p></td><td style=\"vertical-align: top; width: 93.75pt;\"><p style=\"text-align: right;\">Date Created:</p></td><td style=\"vertical-align: top; width: 135pt;\"><p>October 17, 2026</p></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "877",
+                      "guid": "7ec380ef-01a1-4c19-8f21-0532615ea26b",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Primary Actor:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>SPCC Employee</p></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "878",
+                      "guid": "8c2577f2-327b-4e08-9ae2-6f2714426e33",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Secondary Actors:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>Senior Person</p></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "879",
+                      "guid": "1fc6e01b-e87c-4b9b-a544-327384622c9b",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Description:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>Allows an SPCC employee to create a senior profile using information provided over the phone.</p></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "880",
+                      "guid": "9841a0f1-13b4-4850-a1ac-c38db07c5125",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Trigger:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>A senior person calls the SPCC to request support</p></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "881",
+                      "guid": "aa67fcee-b11e-4f31-b601-c5a8f7b9a36b",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Preconditions:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>PRE-1.1 The employee is logged in and authorized to use the VMS</p></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "882",
+                      "guid": "abaeb594-e216-487b-8b1a-14889d5e24de",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Postconditions:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>POST-1. The senior's profile and support needs are saved in the system.</p></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "883",
+                      "guid": "f03c9c9c-dbf9-470c-8b30-cc65930d48fb",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Normal Flow:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><ol start=\"1\" type=\"1\"><li>The employee collects the senior's information.</li><li>The employee enters the information into the VMS.</li><li>The VMS validates and saves the profile.</li><li>The VMS confirms successful creation.</li></ol></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "884",
+                      "guid": "68fdc9e8-0668-4ce9-a1ff-a0eb964f343d",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Alternative Flows:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><ol start=\"1\" type=\"1\"><li>The employee searches for an existing profile and updates its information instead.</li></ol></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "885",
+                      "guid": "aa56ec7e-c262-4ddf-a2ce-f6ee351eaf32",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Exceptions:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><ol start=\"1\" type=\"1\"><li>Missing information prompts the employee to correct the required fields.</li><li>A system error prevents saving, and the VMS displays an error message.</li></ol></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "886",
+                      "guid": "4bd717ec-57f1-4565-b151-ad5166baac58",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Priority:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>&nbsp;High</p></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "887",
+                      "guid": "3e0da3e6-b227-4987-b258-8757d8169743",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Business Rules:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>BR-1.1 Only authorized employees can create or update senior profiles.</p></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "888",
+                      "guid": "ffec436c-b87c-4c04-bef7-52d8ffffc7d3",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Other Information:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>Personal information must be protected from unauthorized access</p></td></tr></tbody></table>"
+                    },
+                    {
+                      "id": "889",
+                      "guid": "23cd6d91-7b78-457b-a2c7-8a380c913642",
+                      "text": "<p>1. The employee collects the senior's information.</p>"
+                    },
+                    {
+                      "id": "890",
+                      "guid": "6780d1dd-01be-4e99-a95a-6df6d45440d3",
+                      "text": "<p>2. The employee enters the information into the VMS.</p>"
+                    },
+                    {
+                      "id": "891",
+                      "guid": "1d88edea-d4a3-433d-ae3f-b01f1d455153",
+                      "text": "<p>3. The VMS validates and saves the profile.</p>"
+                    },
+                    {
+                      "id": "892",
+                      "guid": "dd346c9e-74f9-40d5-a0c6-b68718246ebe",
+                      "text": "<p>4. The VMS confirms successful creation.</p>"
+                    },
+                    {
+                      "id": "893",
+                      "guid": "81533716-428c-47da-aad9-28c2e271d5f9",
+                      "text": "<p>5. The employee searches for an existing profile and updates its information instead.</p>"
+                    },
+                    {
+                      "id": "894",
+                      "guid": "42c9819a-7bc7-45e6-b379-651793c6beea",
+                      "text": "<p>6. Missing information prompts the employee to correct the required fields.</p>"
+                    },
+                    {
+                      "id": "895",
+                      "guid": "e9b964d0-c1e5-4945-88f9-7ff44f996756",
+                      "text": "<p>7. A system error prevents saving, and the VMS displays an error message.</p>"
                     }
                   ]
                 },
                 {
-                  "id": "115",
-                  "guid": "7624fed7-2ebe-4aeb-8cca-6f161ed6f33a",
-                  "heading": "UC-1 Create New Volunteer",
+                  "id": "896",
+                  "guid": "af81a526-ce45-4162-9fed-1b6f3bbdc62a",
+                  "heading": "Use Case 2: Approve New Volunteer",
                   "children": [
                     {
-                      "id": "116",
-                      "guid": "285af289-7a56-430d-bb05-c6e1e9ef0bd7",
-                      "text": "<p><strong>ID and Name:</strong> UC-1 Create New Volunteer</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-90"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-90"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
+                      "id": "897",
+                      "guid": "64b1ed6d-8513-46a0-b70c-2ab686e31d47",
+                      "text": "<table style=\"width:444.0pt;\"><tbody><tr><td style=\"width:1.5in;\"><p style=\"text-align:right;\"><span style=\"color:black;\">ID and Name:</span></p></td><td style=\"width:336.0pt;\"><p><span style=\"color:black;\"><span> </span></span><span style=\"color:#0D0D0D;\">UC-2: Approve New Volunteer</span></p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "117",
-                      "guid": "7d981eb8-d5a7-4cd5-ad43-dde44a05e5b1",
-                      "text": "<p><strong>Author:</strong> VMS team (Sulav, Mahdi, Jaydin)</p>"
+                      "id": "898",
+                      "guid": "42518e71-1841-4895-b459-ad54961c49e3",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Author:</p></td><td style=\"vertical-align: top; width: 107.25pt;\"><p>&nbsp;Administrator</p></td><td style=\"vertical-align: top; width: 93.75pt;\"><p style=\"text-align: right;\">Date Created:</p></td><td style=\"vertical-align: top; width: 135pt;\"><p>October 17, 2026</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "118",
-                      "guid": "b0ba4798-e9fd-4a01-86f4-7d0444c96759",
-                      "text": "<p><strong>Date Created:</strong> 2026-10-17 (revised 2026-12-06)</p>"
+                      "id": "899",
+                      "guid": "cb1db0b0-60a6-47fb-81b4-7aeae1e3853f",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Primary Actor:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>Volunteer Administrator</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "119",
-                      "guid": "4e1c4d7c-b3d5-4851-9beb-f126cdf7a7ac",
-                      "text": "<p><strong>Primary Actor:</strong> Volunteer (applicant)</p>"
+                      "id": "900",
+                      "guid": "9e879f05-a3e0-4698-aa9e-ef6b293285e6",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Secondary Actors:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>Volunteer; Government Background Check System (BCS); Educational Certificate Verification Authority</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "120",
-                      "guid": "2552777b-df83-4c00-a946-f82fdb346ba5",
-                      "text": "<p><strong>Secondary Actors:</strong> Volunteer Administrator, Notification Service</p>"
+                      "id": "901",
+                      "guid": "1024da82-3e35-4cfc-a16e-5d280cd75656",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Description:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>Allows an administrator to screen a volunteer, verify required information, and approve eligible applicants.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "121",
-                      "guid": "b1a94e5f-fb5f-4fb8-bdf0-a29a218aa793",
-                      "text": "<p><strong>Description:</strong> A person who wants to volunteer registers in the VMS. They enter their personal and contact details, favoured volunteer activities and availability, and, if they want to coach students, their educational qualifications. The VMS creates an account and a volunteer profile with status Pending, so that volunteer administrators can screen it.</p>"
+                      "id": "902",
+                      "guid": "a1b24533-37f8-4593-bf94-9ce11c171001",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Trigger:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>A newly registered volunteer is ready for administrative review.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "122",
-                      "guid": "42295b56-ab1f-4a90-9afa-690fd1ad68b7",
-                      "text": "<p><strong>Trigger:</strong> The applicant selects “Register as a Volunteer” on the VMS home page.</p>"
+                      "id": "903",
+                      "guid": "e0ef3f31-9b9d-4702-9228-ca7cda723105",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Preconditions:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>PRE-1.2 The volunteer has submitted a profile.</p><p>PRE-2.1 The administrator is logged in and authorized.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "123",
-                      "guid": "2a74b63c-6c87-4e4f-ad8f-7d5b2f874523",
-                      "text": "<p>Preconditions:</p>",
-                      "children": [
-                        {
-                          "id": "124",
-                          "guid": "3dc064e7-1d4f-47d3-847b-59d07a8a5fba",
-                          "text": "<p>PRE-1. The applicant has internet access and a supported web browser.</p>"
-                        },
-                        {
-                          "id": "125",
-                          "guid": "280f203e-ceb1-4a20-9ab8-ead3680a7257",
-                          "text": "<p>PRE-2. No volunteer account exists with the applicant’s email address.</p>"
-                        }
-                      ]
+                      "id": "904",
+                      "guid": "d3a9afae-be77-4370-87d0-3e7e2f7b0c75",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Normal Flow:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>1. The administrator reviews the volunteer's profile.</p><p>2. The administrator submits a background-check request.</p><p>3. The BCS returns the result when available.</p><p>4. Educational certificates are verified if the volunteer intends to teach children.</p><p>5. The administrator approves the volunteer if all required checks are satisfactory</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "126",
-                      "guid": "2b7bae01-84a9-44e8-8cf4-22e2bca9dcb7",
-                      "text": "<p>Postconditions:</p>",
-                      "children": [
-                        {
-                          "id": "127",
-                          "guid": "64bb21c3-41ec-4e6b-99bd-ef9311151d9f",
-                          "text": "<p>POST-1. A new volunteer profile is stored with approval status Pending.</p>"
-                        },
-                        {
-                          "id": "128",
-                          "guid": "54cbb2ad-fd99-4552-84bb-14244db74072",
-                          "text": "<p>POST-2. The applicant has an account to sign in and view their application status.</p>"
-                        },
-                        {
-                          "id": "129",
-                          "guid": "1252a864-3841-4097-99a2-ae43982097d5",
-                          "text": "<p>POST-3. The new registration appears in the volunteer administrators’ list of new registrations.</p>"
-                        }
-                      ]
+                      "id": "905",
+                      "guid": "1fdfad86-5935-4c62-8d6a-5cd3ec626ce1",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Alternative Flows:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>1. If educational verification is not required, the process continues without it.</p><p>2. If a check is pending, the volunteer remains unapproved until the result is available.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "130",
-                      "guid": "25b0c78c-f482-4a39-ab10-0a200f567ade",
-                      "text": "<p>Normal Flow: 1.0 Register as a senior-peer volunteer</p>",
-                      "children": [
-                        {
-                          "id": "131",
-                          "guid": "3bf35d5c-32cd-4925-acf5-8cb70d9a28f9",
-                          "text": "<p>1. The applicant selects “Register as a Volunteer”.</p>"
-                        },
-                        {
-                          "id": "132",
-                          "guid": "fd8d9440-31cb-41b0-a2ce-b38123080cc3",
-                          "text": "<p>2. The VMS displays the registration form.</p>"
-                        },
-                        {
-                          "id": "133",
-                          "guid": "460a0d9c-2d7f-4a12-ba04-a8e324475b7f",
-                          "text": "<p>3. The applicant enters their name, phone number, email address, home address and a password.</p>"
-                        },
-                        {
-                          "id": "134",
-                          "guid": "56280e6f-b7b6-4853-9ae1-5f0f813c3a7a",
-                          "text": "<p>4. The applicant selects their favoured volunteer activities (for example daily calls, appointment reminders, wellness follow-up) and their availability.</p>"
-                        },
-                        {
-                          "id": "135",
-                          "guid": "e15a26fc-f6a8-42fd-83ab-8e532434636c",
-                          "text": "<p>5. The applicant submits the form.</p>"
-                        },
-                        {
-                          "id": "136",
-                          "guid": "5a84c0ca-76ef-4d12-935f-17822a34825d",
-                          "text": "<p>6. The VMS checks that all required fields are complete and valid and that the email address is not already registered.</p>"
-                        },
-                        {
-                          "id": "137",
-                          "guid": "2f5d7b53-e065-48e4-9181-edf9781cfee0",
-                          "text": "<p>7. The VMS creates the account and the volunteer profile with approval status Pending.</p>"
-                        },
-                        {
-                          "id": "138",
-                          "guid": "aaee864f-ce53-4587-801e-e7d7fd9fe640",
-                          "text": "<p>8. The VMS displays a confirmation explaining the next steps (screening, background check, approval).</p>"
-                        },
-                        {
-                          "id": "139",
-                          "guid": "017eb06b-ce20-46c2-91f6-1c4e38e9cde6",
-                          "text": "<p>9. The VMS notifies the volunteer administrators that a new registration is waiting for screening.</p>"
-                        }
-                      ]
+                      "id": "906",
+                      "guid": "7a68741b-07cd-4bbc-bff0-6fdd74119765",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Exceptions:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>1. An unsatisfactory background check prevents approval.</p><p>2. If the BCS is unavailable, the check remains pending until it can be processed.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "140",
-                      "guid": "58d9484e-8878-47a2-942d-aa5e592e8e10",
-                      "text": "<p>Alternative Flows:</p>",
-                      "children": [
-                        {
-                          "id": "141",
-                          "guid": "f8511eb6-21ac-44c8-96fd-e1e60f063d26",
-                          "text": "<p><strong>1.1 Register as a student-peer volunteer:</strong> Branches at step 4 when the applicant indicates they want to coach students. The VMS asks for educational qualifications and certificate details; the applicant enters them; the VMS marks the certificates as Not yet verified. Rejoins the normal flow at step 5. (Student assignments are offered in the student support release.)</p>"
-                        },
-                        {
-                          "id": "142",
-                          "guid": "a6c7b36a-1601-49e0-af58-5b3ef8286dd8",
-                          "text": "<p><strong>1.2 Administrator registers an applicant:</strong> Starts instead of step 1 when a volunteer administrator selects “New Volunteer” for an applicant who cannot register online. The administrator enters the applicant’s details (steps 3–5). After step 7, the VMS sends the applicant a notification to activate the account and set a password. Rejoins at step 8.</p>"
-                        }
-                      ]
+                      "id": "907",
+                      "guid": "41e6ca51-1997-4136-85a8-4024cd34988e",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Priority:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>&nbsp;High</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "143",
-                      "guid": "e5bb9e57-8edf-4d4a-9f4c-e580f4ef853c",
-                      "text": "<p>Exceptions:</p>",
-                      "children": [
-                        {
-                          "id": "144",
-                          "guid": "1b3179c4-b450-4a9d-a8bb-57a40fb81def",
-                          "text": "<p><strong>1.0.E1 Required information missing or invalid:</strong> At step 6, the VMS highlights each missing or invalid field with a message explaining how to correct it, keeps the information already entered, and returns to step 3.</p>"
-                        },
-                        {
-                          "id": "145",
-                          "guid": "84272e9e-eab1-4eb4-b69d-88114b15beba",
-                          "text": "<p><strong>1.0.E2 Email address already registered:</strong> At step 6, the VMS informs the applicant that an account already exists and offers sign-in or password reset. No new profile is created. The use case ends unless the applicant enters a different email address.</p>"
-                        },
-                        {
-                          "id": "146",
-                          "guid": "9dd42658-d0fc-4524-ad5c-303aa6d1c948",
-                          "text": "<p><strong>1.0.E3 Profile cannot be saved:</strong> At step 7, if a system error occurs, the VMS displays an error message, creates no account or profile, and lets the applicant try again.</p>"
-                        },
-                        {
-                          "id": "147",
-                          "guid": "6588a159-ea2a-487d-baca-edf1796e8337",
-                          "text": "<p><strong>1.1.E1 Certificate details incomplete:</strong> In alternative flow 1.1, if certificate details are missing, the VMS asks the applicant to complete them or to continue as a senior-peer only.</p>"
-                        }
-                      ]
+                      "id": "908",
+                      "guid": "5f0d2e9a-61db-4a3e-9e4b-e0731e05aca5",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Business Rules:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>BR-1.2 Volunteers must pass the required background check before approval.</p><p>BR-2.1 Educational certificates must be verified for teaching volunteers.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "148",
-                      "guid": "45abb322-1d08-49da-a7c0-b1fb3330df07",
-                      "text": "<p><strong>Priority:</strong> High</p>"
+                      "id": "909",
+                      "guid": "8eb81579-c295-4bf5-b154-dd8371a25d55",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Assumptions:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>The government BCS is available during its operating hours.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "149",
-                      "guid": "653a3ed9-602d-4282-bc66-c885432b646d",
-                      "text": "<p><strong>Business Rules:</strong> BR-1, BR-2, BR-9</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-663",
-                          "SRS-664",
-                          "SRS-671"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-663",
-                              "SRS-664",
-                              "SRS-671"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "150",
-                      "guid": "3ea53e87-83d2-4ad6-8945-e9dbf39dae03",
-                      "text": "<p>Assumptions:</p>",
-                      "children": [
-                        {
-                          "id": "151",
-                          "guid": "204ae80f-bd7e-46ac-aeeb-8825a91611ce",
-                          "text": "<p>Applicants can use a basic web form on a computer or smartphone.</p>"
-                        },
-                        {
-                          "id": "152",
-                          "guid": "35a072a9-0c5d-4e51-898c-99cfa9ede842",
-                          "text": "<p>Applicants provide truthful information; it is checked later through screening and the background check (UC-2).</p>",
-                          "links": {
-                            "reference": [
-                              "SRS-91"
-                            ]
-                          },
-                          "history": [
-                            {
-                              "addedLink": {
-                                "target": [
-                                  "SRS-91"
-                                ],
-                                "type": "reference"
-                              },
-                              "changedBy": {
-                                "company": "Thompson Rivers University",
-                                "email": "t00758528@mytru.ca",
-                                "name": "T00758528"
-                              },
-                              "changedOn": "2026-12-07T06:47:09.959Z"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "id": "153",
-                      "guid": "8ff297ab-52a7-4712-8fe2-af3f944bbde7",
-                      "text": "<p><strong>Other Information:</strong> At least 90% of first-time applicants should complete registration without help in 10 minutes or less (USA-1). Registration is all-or-nothing: if the connection is lost or an error occurs before step 7 completes, no account or profile is stored, so no partial record is left.</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-622"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-622"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
+                      "id": "910",
+                      "guid": "300a4909-31d8-417c-8f0d-46eb4554d94c",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Other Information:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>The VMS tracks background checks but does not perform them itself.</p></td></tr></tbody></table>"
                     }
                   ]
                 },
                 {
-                  "id": "154",
-                  "guid": "9ba5e7f5-acc0-4da7-8d42-d0da59cd9c7f",
-                  "heading": "UC-2 Approve New Volunteer",
+                  "id": "911",
+                  "guid": "3b9ba575-ff83-4452-99c6-792bf8cf9dd5",
+                  "heading": "Use Case 3: Generate Daily Report",
                   "children": [
                     {
-                      "id": "155",
-                      "guid": "eb53f3ae-0b75-48a9-86e7-a83eba225c33",
-                      "text": "<p><strong>ID and Name:</strong> UC-2 Approve New Volunteer</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-91"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-91"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
+                      "id": "912",
+                      "guid": "c2fc7889-930e-4b6d-940d-bb76b5e042ba",
+                      "text": "<table style=\"width:444.0pt;\"><tbody><tr><td style=\"width:1.5in;\"><p style=\"text-align:right;\"><span>ID and Name:</span></p></td><td style=\"width:336.0pt;\"><p><span><span> </span></span><span style=\"color:#0D0D0D;\">UC-3: Generate Daily Report</span></p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "156",
-                      "guid": "924727bf-007d-4a0c-915b-4dd41eeaa1d8",
-                      "text": "<p><strong>Author:</strong> VMS team (Sulav, Mahdi, Jaydin)</p>"
+                      "id": "913",
+                      "guid": "71a8768a-a535-4cdf-b658-69784c860983",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Author:</p></td><td style=\"vertical-align: top; width: 107.25pt;\"><p>&nbsp;Administrator</p></td><td style=\"vertical-align: top; width: 93.75pt;\"><p style=\"text-align: right;\">Date Created:</p></td><td style=\"vertical-align: top; width: 135pt;\"><p>&nbsp;October 17, 2026</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "157",
-                      "guid": "eb4d07fd-855a-42e9-8fad-f73335543828",
-                      "text": "<p><strong>Date Created:</strong> 2026-10-17 (revised 2026-12-06)</p>"
+                      "id": "914",
+                      "guid": "b07024b2-733e-4078-94ee-6632579035ec",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Primary Actor:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>Volunteer Administrator</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "158",
-                      "guid": "2486a611-d9b2-4d5e-ace5-1243687b66b2",
-                      "text": "<p><strong>Primary Actor:</strong> Volunteer Administrator</p>"
+                      "id": "915",
+                      "guid": "f01965c0-64bf-48a6-bf13-250523af1dc0",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Secondary Actors:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>VMS Forecasting Component; Senior Case Database; Volunteer Records Database</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "159",
-                      "guid": "ab6f303d-5a30-47d7-866f-a147e0b10b60",
-                      "text": "<p><strong>Secondary Actors:</strong> Background Check System (BCS), Educational Certificate Verification Authority, Volunteer, Notification Service</p>"
+                      "id": "916",
+                      "guid": "8e5714f3-f985-4f30-b4f0-dd2221f328a4",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Description:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>Generates a daily report forecasting senior support cases for the following week and identifying possible volunteer shortages.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "160",
-                      "guid": "1b5fc1ec-8c4c-4c4d-8940-b47deeb76137",
-                      "text": "<p><strong>Description:</strong> A volunteer administrator reviews a newly registered volunteer, performs the initial screening, submits the profile to the government BCS, verifies educational certificates for volunteers who will coach students, and approves the volunteer when all required checks are satisfactory. The volunteer is notified of the decision.</p>"
+                      "id": "917",
+                      "guid": "c5c18ae5-adf4-4ba8-a135-32345d2ceab6",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Trigger:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>The daily reporting schedule starts, or an administrator requests a report</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "161",
-                      "guid": "91ee26ff-4ce5-4b22-8043-9303e7fdcbf5",
-                      "text": "<p><strong>Trigger:</strong> The administrator selects a volunteer from the list of new registrations.</p>"
+                      "id": "918",
+                      "guid": "d39d9eec-4d1c-445e-bd8e-28937d55d673",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Preconditions:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>PRE-1.3 The VMS is operational and the administrator is authorized.</p><p>PRE-2.2 Relevant case and volunteer data is available.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "162",
-                      "guid": "ef93c3da-fb2c-4662-95b9-681715578819",
-                      "text": "<p>Preconditions:</p>",
-                      "children": [
-                        {
-                          "id": "163",
-                          "guid": "a719442d-d662-43af-b5f2-24c7dcea4a8a",
-                          "text": "<p>PRE-1. The administrator is signed in with the Volunteer Administrator role.</p>"
-                        },
-                        {
-                          "id": "164",
-                          "guid": "c891c1ad-b7ff-483f-8306-ce8fb5c3b074",
-                          "text": "<p>PRE-2. The volunteer’s profile exists with approval status Pending.</p>"
-                        }
-                      ]
+                      "id": "919",
+                      "guid": "0db699e9-0a68-476b-9d8c-b38af5756f26",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Postconditions:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>POST-1. A daily report is generated and made available to the administrator.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "165",
-                      "guid": "ba7d2641-2699-4b3d-ae82-f7f0080bcc2e",
-                      "text": "<p>Postconditions:</p>",
-                      "children": [
-                        {
-                          "id": "166",
-                          "guid": "1e50994c-5d37-4f8c-8989-ce74b589c74a",
-                          "text": "<p>POST-1. The volunteer’s approval status is Approved, with the decision date and the approving administrator recorded.</p>"
-                        },
-                        {
-                          "id": "167",
-                          "guid": "d75f39df-c257-4571-9efc-0823cd16f957",
-                          "text": "<p>POST-2. The approved volunteer is available for matching and assignment (UC-6).</p>",
-                          "links": {
-                            "reference": [
-                              "SRS-95"
-                            ]
-                          },
-                          "history": [
-                            {
-                              "addedLink": {
-                                "target": [
-                                  "SRS-95"
-                                ],
-                                "type": "reference"
-                              },
-                              "changedBy": {
-                                "company": "Thompson Rivers University",
-                                "email": "t00758528@mytru.ca",
-                                "name": "T00758528"
-                              },
-                              "changedOn": "2026-12-07T06:47:09.959Z"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "168",
-                          "guid": "ee6654ad-52b7-4e7f-9d91-a54149bc1a27",
-                          "text": "<p>POST-3. The volunteer has been notified of the approval.</p>"
-                        }
-                      ]
+                      "id": "920",
+                      "guid": "f9f0050e-fafe-416a-a683-966b9409cc35",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Normal Flow:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>1. The VMS retrieves senior case and volunteer data.</p><p>2. The system forecasts senior cases for the next seven days.</p><p>3. The system compares expected demand with volunteer availability.</p><p>4. The VMS generates the report and notifies the administrator.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "169",
-                      "guid": "ec1c2d3d-d98e-46c4-9345-2c44f741ed8b",
-                      "text": "<p>Normal Flow: 2.0 Approve a senior-peer volunteer</p>",
-                      "children": [
-                        {
-                          "id": "170",
-                          "guid": "e9c8cfda-f9d6-4bcc-8b96-c3f25e3155a1",
-                          "text": "<p>1. The administrator opens the list of new registrations.</p>"
-                        },
-                        {
-                          "id": "171",
-                          "guid": "33288bd8-a429-43d1-8b74-fa2e6f87ac27",
-                          "text": "<p>2. The VMS displays the volunteers with status Pending and their registration dates.</p>"
-                        },
-                        {
-                          "id": "172",
-                          "guid": "1c161f2a-df87-4712-874b-3f0445f286c6",
-                          "text": "<p>3. The administrator selects a volunteer.</p>"
-                        },
-                        {
-                          "id": "173",
-                          "guid": "22481235-a01b-463f-9452-5f55cd91697e",
-                          "text": "<p>4. The VMS displays the volunteer’s profile and current screening status.</p>"
-                        },
-                        {
-                          "id": "174",
-                          "guid": "a5bd5056-ce99-42c1-b05f-bd9211def9aa",
-                          "text": "<p>5. The administrator completes the initial screening and selects “Submit for Background Check”.</p>"
-                        },
-                        {
-                          "id": "175",
-                          "guid": "3625db32-3926-4fec-b018-54a3c50acef9",
-                          "text": "<p>6. The VMS sends the background check request to the BCS and sets the check status to In Progress.</p>"
-                        },
-                        {
-                          "id": "176",
-                          "guid": "ec09865e-a93c-47bb-87fd-ac1871d44096",
-                          "text": "<p>7. The BCS returns the background check result.</p>"
-                        },
-                        {
-                          "id": "177",
-                          "guid": "266f1e19-1a20-4170-951e-21524aa36b77",
-                          "text": "<p>8. The VMS records the result and notifies the administrator that it is available.</p>"
-                        },
-                        {
-                          "id": "178",
-                          "guid": "96370559-954a-4c88-869f-cdee98359c7a",
-                          "text": "<p>9. The administrator reviews the result and selects “Approve”.</p>"
-                        },
-                        {
-                          "id": "179",
-                          "guid": "c0525fee-226b-41de-b637-9bb4b316979c",
-                          "text": "<p>10. The VMS confirms that all required checks are satisfactory, sets the approval status to Approved, and records the date and administrator.</p>"
-                        },
-                        {
-                          "id": "180",
-                          "guid": "e1ea6078-c2a3-4feb-894d-fbf77ae74a4f",
-                          "text": "<p>11. The VMS notifies the volunteer that they have been approved.</p>"
-                        }
-                      ]
+                      "id": "921",
+                      "guid": "01989acb-435a-41ba-8bc2-fc74fe82503d",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Alternative Flows:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>1. The administrator manually requests a report instead of waiting for the scheduled report.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "181",
-                      "guid": "2f8e705f-52e7-42a4-85f2-ce073c97f7b4",
-                      "text": "<p>Alternative Flows:</p>",
-                      "children": [
-                        {
-                          "id": "182",
-                          "guid": "1b57b296-b026-4c39-a377-fbb4280055d8",
-                          "text": "<p><strong>2.1 Verify educational certificates for a student-peer:</strong> Branches after step 8 when the volunteer applied to coach students. The administrator obtains verification from the Educational Certificate Verification Authority (method TBD-8) and records the result (Verified or Not verified). The VMS records it. Rejoins at step 9.</p>",
-                          "links": {
-                            "reference": [
-                              "SRS-717"
-                            ]
-                          },
-                          "history": [
-                            {
-                              "addedLink": {
-                                "target": [
-                                  "SRS-717"
-                                ],
-                                "type": "reference"
-                              },
-                              "changedBy": {
-                                "company": "Thompson Rivers University",
-                                "email": "t00758528@mytru.ca",
-                                "name": "T00758528"
-                              },
-                              "changedOn": "2026-12-07T06:47:09.959Z"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "183",
-                          "guid": "12eaaf09-59c3-49d2-9a30-ff17992f8b68",
-                          "text": "<p><strong>2.2 Reject during initial screening:</strong> Branches at step 5 when the profile is incomplete or unsuitable. The administrator selects “Reject” and enters a reason. The VMS sets the status to Rejected, records the reason, and notifies the volunteer. The use case ends.</p>"
-                        },
-                        {
-                          "id": "184",
-                          "guid": "b5b863e4-30c9-4dd3-83aa-b44ffaa86afe",
-                          "text": "<p><strong>2.3 Request submitted outside BCS working hours:</strong> At step 6, if the BCS is outside its working hours, the request is queued by the BCS and the status stays In Progress. The result is returned on the next working day. Rejoins at step 7.</p>"
-                        }
-                      ]
+                      "id": "922",
+                      "guid": "cfe91660-3988-4f45-a5f3-3a9372440b06",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Exceptions:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>1. If required data is unavailable, the VMS displays a warning.</p><p>2. If report generation fails, the system informs the administrator and allows another attempt</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "185",
-                      "guid": "1867563b-c047-4923-8b5c-f081b4717e80",
-                      "text": "<p>Exceptions:</p>",
-                      "children": [
-                        {
-                          "id": "186",
-                          "guid": "0666a5fa-41a9-45d9-a962-2ef3e5f10f49",
-                          "text": "<p><strong>2.0.E1 BCS unavailable:</strong> At step 6, if the BCS cannot be reached, the VMS keeps the request queued, shows the status Waiting for BCS, notifies the administrator, and resubmits it automatically when the BCS becomes available (retry interval TBD-10).</p>",
-                          "links": {
-                            "reference": [
-                              "SRS-719"
-                            ]
-                          },
-                          "history": [
-                            {
-                              "addedLink": {
-                                "target": [
-                                  "SRS-719"
-                                ],
-                                "type": "reference"
-                              },
-                              "changedBy": {
-                                "company": "Thompson Rivers University",
-                                "email": "t00758528@mytru.ca",
-                                "name": "T00758528"
-                              },
-                              "changedOn": "2026-12-07T06:47:09.959Z"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "187",
-                          "guid": "6d8fdc0c-57f2-437f-9518-ba6949d374ad",
-                          "text": "<p><strong>2.0.E2 Background check unsatisfactory:</strong> At step 8, if the result is unsatisfactory, the VMS blocks approval. The administrator confirms the rejection; the VMS sets the status to Rejected and notifies the volunteer. The use case ends.</p>"
-                        },
-                        {
-                          "id": "188",
-                          "guid": "2f4770eb-f660-41c9-ad96-7032b9905006",
-                          "text": "<p><strong>2.0.E3 Required check incomplete:</strong> At step 10, if any required check is not complete or satisfactory, the VMS does not approve the volunteer and lists the outstanding checks.</p>"
-                        },
-                        {
-                          "id": "189",
-                          "guid": "0741f05e-abaf-4bfe-a623-efea503015e4",
-                          "text": "<p><strong>2.1.E1 Certificate cannot be verified:</strong> In alternative flow 2.1, if the certificates are not verified, the VMS records Not verified. The volunteer may be approved as a senior-peer only and is excluded from student cases.</p>"
-                        }
-                      ]
+                      "id": "923",
+                      "guid": "783970a6-f7b5-4394-b3f0-fe474ba235dd",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Priority:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>&nbsp;High</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "190",
-                      "guid": "945c401f-9dbc-49ee-8c95-21ec14ee24f9",
-                      "text": "<p><strong>Priority:</strong> High</p>"
+                      "id": "924",
+                      "guid": "c68fc298-75a0-4072-bd6c-f198c6cce081",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Business Rules:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>BR-1.3 The daily report must forecast senior case demand for the following seven days.</p><p>BR-2.2 Senior support is the highest priority for the initial release.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "191",
-                      "guid": "c42a98a9-1cb3-4d40-9e3a-43e775b9ec61",
-                      "text": "<p><strong>Business Rules:</strong> BR-1, BR-2, BR-5</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-663",
-                          "SRS-664",
-                          "SRS-667"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-663",
-                              "SRS-664",
-                              "SRS-667"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
+                      "id": "925",
+                      "guid": "245ab8d5-03ba-4955-a553-b67009bc7117",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Assumptions:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>The system has sufficient data to produce a useful forecast.</p></td></tr></tbody></table>"
                     },
                     {
-                      "id": "192",
-                      "guid": "5a417f07-b273-4595-a8d6-050611a3bbe2",
-                      "text": "<p>Assumptions:</p>",
-                      "children": [
-                        {
-                          "id": "193",
-                          "guid": "1f567f0b-bd4e-4ac9-a2ac-c1f76ea022e6",
-                          "text": "<p>The BCS will be ready by the end of next month and can process about 1,000 background checks per hour.</p>"
-                        },
-                        {
-                          "id": "194",
-                          "guid": "d5285293-54ac-4fb7-8dd3-c6ac478dc958",
-                          "text": "<p>The BCS returns results only during working hours, because police officers must approve part of each check.</p>"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "195",
-                      "guid": "a75ad987-fcb5-4f30-b477-cc8eead8d212",
-                      "text": "<p><strong>Other Information:</strong> The VMS tracks background checks but does not perform them. Every approval or rejection is recorded in the audit log (SEC-4). If the system fails during step 10, the approval status is left unchanged (Pending) so the administrator can repeat the step; no partial approval is stored.</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-638"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-638"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "id": "196",
-                  "guid": "8bf94ac1-c513-464b-b809-f535a1aa77f9",
-                  "heading": "UC-3 Generate Daily Report",
-                  "children": [
-                    {
-                      "id": "197",
-                      "guid": "3215321d-b7ee-4887-9c9b-9cbce2a59a41",
-                      "text": "<p><strong>ID and Name:</strong> UC-3 Generate Daily Report</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-92"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-92"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "198",
-                      "guid": "8bfe32ca-2d0f-4bfb-b899-38cdbe38aeef",
-                      "text": "<p><strong>Author:</strong> VMS team (Sulav, Mahdi, Jaydin)</p>"
-                    },
-                    {
-                      "id": "199",
-                      "guid": "dd197d13-2a90-425d-be4a-8ac96e8039a3",
-                      "text": "<p><strong>Date Created:</strong> 2026-10-17 (revised 2026-12-06)</p>"
-                    },
-                    {
-                      "id": "200",
-                      "guid": "81c11818-f920-4051-b1d6-715f97e41c41",
-                      "text": "<p><strong>Primary Actor:</strong> Daily Timer</p>"
-                    },
-                    {
-                      "id": "201",
-                      "guid": "42dade3c-395a-4e5c-af7e-ae77f7777c12",
-                      "text": "<p><strong>Secondary Actors:</strong> Volunteer Administrator, Notification Service</p>"
-                    },
-                    {
-                      "id": "202",
-                      "guid": "9f2491eb-4e7d-4610-86d3-56026b1b1f38",
-                      "text": "<p><strong>Description:</strong> Every day at the scheduled time, the VMS collects the current case, assignment and volunteer data, forecasts the number of senior cases for each of the next seven days, compares the forecast with available volunteers, flags possible shortages, stores the daily report, and notifies volunteer administrators so they can plan the next week (for example, by reassigning volunteers to more severe cases).</p>"
-                    },
-                    {
-                      "id": "203",
-                      "guid": "ddeac0c6-32a8-43a7-bcab-37a34fe68213",
-                      "text": "<p><strong>Trigger:</strong> The scheduled daily report time is reached.</p>"
-                    },
-                    {
-                      "id": "204",
-                      "guid": "eb94f9d6-b5a7-4ba6-bf76-b50eaa6da534",
-                      "text": "<p>Preconditions:</p>",
-                      "children": [
-                        {
-                          "id": "205",
-                          "guid": "a2a14fb6-89e6-44c6-98d7-e2bb034c17eb",
-                          "text": "<p>PRE-1. The daily report time has been configured.</p>"
-                        },
-                        {
-                          "id": "206",
-                          "guid": "1637e6ba-4777-4924-9ed4-4f992b8c1f9f",
-                          "text": "<p>PRE-2. The VMS can read the case, assignment and volunteer records.</p>"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "207",
-                      "guid": "3322ad30-9d93-4362-8fc2-f3a966db1719",
-                      "text": "<p>Postconditions:</p>",
-                      "children": [
-                        {
-                          "id": "208",
-                          "guid": "e7fe889c-00ae-4efd-9e70-ce312b68c82a",
-                          "text": "<p>POST-1. A daily report with the current date is stored and available in the Reports area.</p>"
-                        },
-                        {
-                          "id": "209",
-                          "guid": "e577e1db-10aa-4ea9-84c3-fb86ead66958",
-                          "text": "<p>POST-2. Volunteer administrators have been notified that the report is available.</p>"
-                        },
-                        {
-                          "id": "210",
-                          "guid": "c485049e-f8bf-4f41-9095-7c1ce7eeb82e",
-                          "text": "<p>POST-3. Days on which forecast demand exceeds available volunteers are flagged as possible shortages.</p>"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "211",
-                      "guid": "4b9a31f0-1404-4cb8-b986-f46c4d83b95f",
-                      "text": "<p>Normal Flow: 3.0 Generate the scheduled daily report</p>",
-                      "children": [
-                        {
-                          "id": "212",
-                          "guid": "39b83c0f-50ac-42d8-b245-3a9042702995",
-                          "text": "<p>1. The Daily Timer signals that the scheduled report time has been reached.</p>"
-                        },
-                        {
-                          "id": "213",
-                          "guid": "e99f262a-2bae-4cb2-b622-440b4ae5f1a3",
-                          "text": "<p>2. The VMS retrieves the senior case records, assignments and volunteer availability.</p>"
-                        },
-                        {
-                          "id": "214",
-                          "guid": "c7ef767c-6a83-4f29-bbe8-71cbf846231d",
-                          "text": "<p>3. The VMS calculates the daily figures: new volunteers registered, new cases, assignments made, accepted, declined and pending, cases still open, and volunteers not assigned.</p>"
-                        },
-                        {
-                          "id": "215",
-                          "guid": "3cfa1b72-638c-4706-92d2-9f1d112415c4",
-                          "text": "<p>4. The VMS forecasts the number of senior cases for each of the next seven days (method TBD-2).</p>",
-                          "links": {
-                            "reference": [
-                              "SRS-711"
-                            ]
-                          },
-                          "history": [
-                            {
-                              "addedLink": {
-                                "target": [
-                                  "SRS-711"
-                                ],
-                                "type": "reference"
-                              },
-                              "changedBy": {
-                                "company": "Thompson Rivers University",
-                                "email": "t00758528@mytru.ca",
-                                "name": "T00758528"
-                              },
-                              "changedOn": "2026-12-07T06:47:09.959Z"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "216",
-                          "guid": "799cf8e8-3d9f-4bc3-8dc4-8d1407d7c9d4",
-                          "text": "<p>5. The VMS compares the forecast with the number of approved, available volunteers and flags any day with a possible shortage.</p>"
-                        },
-                        {
-                          "id": "217",
-                          "guid": "0ce98b42-fddb-457d-88fd-4d5e6f803e19",
-                          "text": "<p>6. The VMS generates and stores the daily report.</p>"
-                        },
-                        {
-                          "id": "218",
-                          "guid": "bfb5b61b-b469-486d-be60-b271f376e37e",
-                          "text": "<p>7. The VMS notifies the volunteer administrators that the report is available, highlighting any possible shortages.</p>"
-                        },
-                        {
-                          "id": "219",
-                          "guid": "d82cd5a0-e59a-4cb0-973e-bb03abc5dcac",
-                          "text": "<p>8. The administrator opens the report.</p>"
-                        },
-                        {
-                          "id": "220",
-                          "guid": "7eb9c9e7-d5ad-4840-b0dd-3c81e9c4ebcc",
-                          "text": "<p>9. The VMS displays the report.</p>"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "221",
-                      "guid": "d41c16db-93f6-4ea1-8141-cd47cffd1f8e",
-                      "text": "<p>Alternative Flows:</p>",
-                      "children": [
-                        {
-                          "id": "222",
-                          "guid": "269e5853-4038-49e5-9862-4ecdbe511907",
-                          "text": "<p><strong>3.1 Administrator requests a report on demand:</strong> Starts instead of step 1 when an administrator selects “Generate Report” in the Reports area. Steps 2–6 are performed, then the VMS displays the report (step 9). No notification is sent.</p>"
-                        },
-                        {
-                          "id": "223",
-                          "guid": "77fc7dfd-cc0a-4194-8b06-89c925e9d3a3",
-                          "text": "<p><strong>3.2 No shortage forecast:</strong> At step 5, if no day exceeds available volunteers, the report states that no shortage is expected. Continues at step 6.</p>"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "224",
-                      "guid": "b3567651-3112-4df3-85f1-2c5c2933c513",
-                      "text": "<p>Exceptions:</p>",
-                      "children": [
-                        {
-                          "id": "225",
-                          "guid": "468e22dc-2e55-4230-952d-6909751bd88b",
-                          "text": "<p><strong>3.0.E1 Not enough data to forecast:</strong> At step 4, if there is not enough historical data, the VMS generates the report with the daily figures and a warning that the forecast is not available.</p>"
-                        },
-                        {
-                          "id": "226",
-                          "guid": "e29fe078-a934-4879-a268-918f0fdc242f",
-                          "text": "<p><strong>3.0.E2 Report generation fails:</strong> At step 6, the VMS records the failure, notifies the administrators, and retries (interval TBD-10). Administrators can also request the report on demand (alternative flow 3.1).</p>",
-                          "links": {
-                            "reference": [
-                              "SRS-719"
-                            ]
-                          },
-                          "history": [
-                            {
-                              "addedLink": {
-                                "target": [
-                                  "SRS-719"
-                                ],
-                                "type": "reference"
-                              },
-                              "changedBy": {
-                                "company": "Thompson Rivers University",
-                                "email": "t00758528@mytru.ca",
-                                "name": "T00758528"
-                              },
-                              "changedOn": "2026-12-07T06:47:09.959Z"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "227",
-                          "guid": "fcf06121-fe6f-45f1-95d2-e309645ac5e9",
-                          "text": "<p><strong>3.0.E3 Notification cannot be delivered:</strong> At step 7, the VMS records the failed delivery (FR-6.5). The report remains available in the Reports area.</p>",
-                          "links": {
-                            "reference": [
-                              "SRS-436"
-                            ]
-                          },
-                          "history": [
-                            {
-                              "addedLink": {
-                                "target": [
-                                  "SRS-436"
-                                ],
-                                "type": "reference"
-                              },
-                              "changedBy": {
-                                "company": "Thompson Rivers University",
-                                "email": "t00758528@mytru.ca",
-                                "name": "T00758528"
-                              },
-                              "changedOn": "2026-12-07T06:47:09.959Z"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "id": "228",
-                      "guid": "dd459a46-2dae-4351-a13c-0d7a22d1f099",
-                      "text": "<p><strong>Priority:</strong> High</p>"
-                    },
-                    {
-                      "id": "229",
-                      "guid": "f553d918-51c2-4cc4-8760-c5afc64b1ac9",
-                      "text": "<p><strong>Business Rules:</strong> BR-4, BR-6</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-666",
-                          "SRS-668"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-666",
-                              "SRS-668"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "230",
-                      "guid": "b5ce34ac-3f05-41c3-b432-c3518543044d",
-                      "text": "<p>Assumptions:</p>",
-                      "children": [
-                        {
-                          "id": "231",
-                          "guid": "6761dcb0-2523-4013-b821-448762549e45",
-                          "text": "<p>Enough historical data will be available to produce a useful forecast.</p>"
-                        },
-                        {
-                          "id": "232",
-                          "guid": "e05d76d1-4a3e-466b-955b-0d03ad003b45",
-                          "text": "<p>A “case” means a senior person who needs help; student requests are reported separately and are not counted as cases.</p>"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "233",
-                      "guid": "83b82b84-a024-4eef-8754-9a47f5c4c3ca",
-                      "text": "<p><strong>Other Information:</strong> The report shall be generated within 10 seconds with up to 15,000 stored cases (PER-3). Forecasts are estimates and cannot guarantee the exact number of future cases. Generating a report does not change any case or volunteer data, so a failed run leaves the data unchanged.</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-630"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-630"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "id": "234",
-                  "guid": "f5ea32f0-ed57-440f-9789-02eb401cf6bc",
-                  "heading": "UC-4 Create New Senior Profile",
-                  "children": [
-                    {
-                      "id": "235",
-                      "guid": "3fff2ab2-b828-4a50-a228-26516ab43176",
-                      "text": "<p><strong>ID and Name:</strong> UC-4 Create New Senior Profile</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-93"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-93"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "236",
-                      "guid": "651ac14d-4403-4db1-9bf1-5c31b9e2939c",
-                      "text": "<p><strong>Author:</strong> VMS team (Sulav, Mahdi, Jaydin)</p>"
-                    },
-                    {
-                      "id": "237",
-                      "guid": "11680b5d-3cc0-435e-aa93-16e76aac743f",
-                      "text": "<p><strong>Date Created:</strong> 2026-10-17 (revised 2026-12-06)</p>"
-                    },
-                    {
-                      "id": "238",
-                      "guid": "39511cbd-499d-4fe2-b448-a8087462a3ec",
-                      "text": "<p><strong>Primary Actor:</strong> SPCC Employee</p>"
-                    },
-                    {
-                      "id": "239",
-                      "guid": "28814157-991e-4fbd-a60a-ccb12d07909b",
-                      "text": "<p><strong>Secondary Actors:</strong> None (the senior person speaks with the employee by phone but does not interact with the VMS)</p>"
-                    },
-                    {
-                      "id": "240",
-                      "guid": "11ee7f07-48df-4727-8916-96c99a23964f",
-                      "text": "<p><strong>Description:</strong> While a senior person is on the phone, an SPCC employee records the senior’s personal details and support needs in the VMS, creating a senior profile and an open case for volunteer assignment.</p>"
-                    },
-                    {
-                      "id": "241",
-                      "guid": "3284aaab-3152-4b32-994e-28a4b0121e98",
-                      "text": "<p><strong>Trigger:</strong> A senior person calls the SPCC to request support.</p>"
-                    },
-                    {
-                      "id": "242",
-                      "guid": "512fe39a-afc3-4eea-8023-5e8f4f0d841c",
-                      "text": "<p>Preconditions:</p>",
-                      "children": [
-                        {
-                          "id": "243",
-                          "guid": "78138cc5-dc9a-443f-bf35-a9398b5d47c0",
-                          "text": "<p>PRE-1. The employee is signed in with the SPCC Employee role.</p>"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "244",
-                      "guid": "bcc8cca7-420a-4f06-9222-f948efe44259",
-                      "text": "<p>Postconditions:</p>",
-                      "children": [
-                        {
-                          "id": "245",
-                          "guid": "3e3702b2-d56f-4055-9218-8fb9fb058466",
-                          "text": "<p>POST-1. The senior’s profile and an open support case are saved.</p>"
-                        },
-                        {
-                          "id": "246",
-                          "guid": "6dcf0446-7183-4532-a7a2-50e184f83e6c",
-                          "text": "<p>POST-2. The new case is visible to volunteer administrators for assignment.</p>"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "247",
-                      "guid": "5e0d83bb-caaf-425a-be53-c85d55c6ae1f",
-                      "text": "<p>Normal Flow: 4.0 Create a senior profile during a call</p>",
-                      "children": [
-                        {
-                          "id": "248",
-                          "guid": "4e1b7f5a-83fd-4cfb-8cdd-e2239af82563",
-                          "text": "<p>1. The senior person calls the SPCC.</p>"
-                        },
-                        {
-                          "id": "249",
-                          "guid": "c60861a2-f975-444b-a05c-7899a330b4e8",
-                          "text": "<p>2. The employee collects the senior’s details, contact information, important dates and requested support (daily calls, reminders, wellness follow-up).</p>"
-                        },
-                        {
-                          "id": "250",
-                          "guid": "b11741c6-e863-43e8-98b7-7c00cba095b1",
-                          "text": "<p>3. The employee enters the details in the VMS.</p>"
-                        },
-                        {
-                          "id": "251",
-                          "guid": "f7db14d5-503d-4bcc-91ed-ba106c065a2e",
-                          "text": "<p>4. The VMS checks that the information is complete.</p>"
-                        },
-                        {
-                          "id": "252",
-                          "guid": "0d8596a6-f236-4801-93d4-0b16a6ec3749",
-                          "text": "<p>5. The VMS saves the senior profile and creates an open case.</p>"
-                        },
-                        {
-                          "id": "253",
-                          "guid": "732c21e9-e426-4c0f-90ef-8a9f0d91c106",
-                          "text": "<p>6. The VMS confirms that the profile was created.</p>"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "254",
-                      "guid": "02a0eb69-7432-4718-b144-d624c90bb5b5",
-                      "text": "<p>Alternative Flows:</p>",
-                      "children": [
-                        {
-                          "id": "255",
-                          "guid": "11b105fc-65e2-4d0b-800a-710f7956dfc6",
-                          "text": "<p><strong>4.1 Senior already has a profile:</strong> Before step 3, the employee searches by name and phone number; if a matching profile exists, the employee opens it and updates the information instead (UC-5). The use case ends.</p>",
-                          "links": {
-                            "reference": [
-                              "SRS-94"
-                            ]
-                          },
-                          "history": [
-                            {
-                              "addedLink": {
-                                "target": [
-                                  "SRS-94"
-                                ],
-                                "type": "reference"
-                              },
-                              "changedBy": {
-                                "company": "Thompson Rivers University",
-                                "email": "t00758528@mytru.ca",
-                                "name": "T00758528"
-                              },
-                              "changedOn": "2026-12-07T06:47:09.959Z"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "id": "256",
-                      "guid": "7239e358-c450-47bc-83ef-ae01aa855e5b",
-                      "text": "<p>Exceptions:</p>",
-                      "children": [
-                        {
-                          "id": "257",
-                          "guid": "23329887-3e42-400b-a208-b63a176e32a3",
-                          "text": "<p><strong>4.0.E1 Information incomplete:</strong> At step 4, the VMS requests the missing information, keeps the entered data, and returns to step 3.</p>"
-                        },
-                        {
-                          "id": "258",
-                          "guid": "8221f6a9-59a7-4c8d-a23b-5437e782ac3d",
-                          "text": "<p><strong>4.0.E2 Profile cannot be saved:</strong> At step 5, if saving fails, the VMS displays an error message, saves nothing, and the save is attempted again (step 5).</p>"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "259",
-                      "guid": "bb1290a8-d44a-47f1-8e05-76205919ab82",
-                      "text": "<p><strong>Priority:</strong> High</p>"
-                    },
-                    {
-                      "id": "260",
-                      "guid": "99930d8d-ae0e-43b3-a03e-7c9335de39bb",
-                      "text": "<p><strong>Business Rules:</strong> BR-7</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-669"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-669"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "261",
-                      "guid": "f029822f-0abd-4dee-8efb-a81575a293eb",
-                      "text": "<p>Assumptions:</p>",
-                      "children": [
-                        {
-                          "id": "262",
-                          "guid": "284095e8-8316-4b3a-bbdb-2180de577d55",
-                          "text": "<p>The senior person can give the needed information over the phone.</p>"
-                        }
-                      ]
-                    },
-                    {
-                      "id": "263",
-                      "guid": "fcb2cd53-b18e-4845-b16a-dc486ff2256b",
-                      "text": "<p><strong>Other Information:</strong> A trained employee shall be able to create a senior profile in 5 minutes or less (USA-3). Senior personal information must be protected from unauthorized access (SEC-1 to SEC-3).</p>",
-                      "links": {
-                        "reference": [
-                          "SRS-624",
-                          "SRS-635",
-                          "SRS-636",
-                          "SRS-637"
-                        ]
-                      },
-                      "history": [
-                        {
-                          "addedLink": {
-                            "target": [
-                              "SRS-624",
-                              "SRS-635",
-                              "SRS-636",
-                              "SRS-637"
-                            ],
-                            "type": "reference"
-                          },
-                          "changedBy": {
-                            "company": "Thompson Rivers University",
-                            "email": "t00758528@mytru.ca",
-                            "name": "T00758528"
-                          },
-                          "changedOn": "2026-12-07T06:47:09.959Z"
-                        }
-                      ]
+                      "id": "926",
+                      "guid": "4d8e78ce-04e7-4431-baa8-a4c0aa623f44",
+                      "text": "<table style=\"text-align: start; width: 444pt;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p style=\"text-align: right;\">Other Information:</p></td><td colspan=\"3\" style=\"vertical-align: top; width: 336pt;\"><p>Forecasts are estimates and cannot guarantee the exact number of future cases</p></td></tr></tbody></table>"
                     }
                   ]
                 }
@@ -5395,7 +4491,7 @@
                 {
                   "id": "462",
                   "guid": "39825c42-d1d3-4c2f-89f1-6f88dbd7a786",
-                  "text": "<p>This feature lets senior-peers record their calls and follow-up, report concerns and receive reminders of seniors’ important dates, and lets administrators monitor engagement. Related use cases: UC-9, UC-10, UC-11, UC-12. Priority: High</p>",
+                  "text": "<p>This feature lets senior peers record their calls and follow up, report concerns and receive reminders of seniors’ important dates, and lets administrators monitor engagement. Related use cases: UC-9, UC-10, UC-11, UC-12. Priority: High</p>",
                   "links": {
                     "reference": [
                       "SRS-98",
@@ -5421,6 +4517,17 @@
                         "name": "T00758528"
                       },
                       "changedOn": "2026-12-07T06:47:09.959Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>This feature lets senior-peers record their calls and follow-up, report concerns and receive reminders of seniors’ important dates, and lets administrators monitor engagement. Related use cases: UC-9, UC-10, UC-11, UC-12. Priority: High</p>"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-08T21:49:08.180Z"
                     }
                   ]
                 }
@@ -5882,7 +4989,7 @@
                 {
                   "id": "484",
                   "guid": "3af31ef4-d26c-41ad-a0c4-402a75289135",
-                  "text": "<p>This feature lets school administrators request student-peers for students and lets administrators review those requests. It is planned for the student support release and is not part of release 1.0. Related use case: UC-13. Priority: Low</p>",
+                  "text": "<p>This feature lets school administrators request student peers for students and lets administrators review those requests. It is planned for the student support release and is not part of release 1.0. Related use case: UC-13. Priority: Low</p>",
                   "links": {
                     "reference": [
                       "SRS-102"
@@ -5902,6 +5009,17 @@
                         "name": "T00758528"
                       },
                       "changedOn": "2026-12-07T06:47:09.959Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>This feature lets school administrators request student-peers for students and lets administrators review those requests. It is planned for the student support release and is not part of release 1.0. Related use case: UC-13. Priority: Low</p>"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-08T21:49:44.317Z"
                     }
                   ]
                 }
@@ -7172,11 +6290,6 @@
                   "id": "591",
                   "guid": "574c3b54-010c-4431-941a-21f827a6c1e2",
                   "text": "<p>UI-12: Screens should use consistent navigation, button labels and message placement, and should meet WCAG 2.1 Level AA accessibility guidelines [REF-6]. (Proposed)</p>",
-                  "links": {
-                    "reference": [
-                      "SRS-46"
-                    ]
-                  },
                   "history": [
                     {
                       "addedLink": {
@@ -7191,6 +6304,20 @@
                         "name": "T00758528"
                       },
                       "changedOn": "2026-12-07T06:47:09.959Z"
+                    },
+                    {
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00758528@mytru.ca",
+                        "name": "T00758528"
+                      },
+                      "changedOn": "2026-12-08T21:16:09.635Z",
+                      "removedLink": {
+                        "target": [
+                          "SRS-46"
+                        ],
+                        "type": "reference"
+                      }
                     }
                   ]
                 }
@@ -7775,7 +6902,7 @@
         {
           "id": "620",
           "guid": "d88f0931-d391-4025-bc0e-9b12bac324cf",
-          "text": "<p>The quality attributes of the VMS are taken only from the stakeholder conversations in Assignments 1 to 4. The table shows where each attribute comes from and which requirements specify it. “Normal operating conditions” means up to 50 concurrent users and up to 500 new cases per day (the Volunteer Administrators champion reported from a few to hundreds of cases per day). In priority order, security and safety take precedence over performance and usability.</p><table><thead><tr><th>Quality attribute</th><th>Stakeholder source</th><th>What was said</th><th>Requirements</th></tr></thead><tbody><tr><td>Performance</td><td>Volunteer Administrators champion (Assignment 4)</td><td>“I want the system to be very fast.”</td><td>PER-1 to PER-6</td></tr><tr><td>Usability</td><td>Volunteer Administrators champion (Assignment 4); Volunteers SME (Assignment 2)</td><td>“Easy to learn, and easy to use”; volunteers need “an easy and simple application”.</td><td>USA-1 to USA-5</td></tr><tr><td>Security (privacy)</td><td>Volunteer Administrators champion (Assignments 2 and 4)</td><td>Students’ and senior people’s data should not be exposed to volunteers; assigned volunteers see only their assigned cases or students.</td><td>SEC-1 to SEC-6</td></tr><tr><td>Reliability (data retention)</td><td>Volunteer Administrators champion (Assignment 4)</td><td>Store the volunteering activities of the last two years for reports; older data is not needed. The volunteer data must be updated after the end of each assignment.</td><td>REL-1 to REL-4, PER-4</td></tr><tr><td>Safety</td><td>Mayor (Assignment 1); Volunteer Administrators champion and Senior People champion (Assignment 2)</td><td>All volunteers must pass the police certificate check; certificates are verified for volunteers who teach children; senior-peers report health issues early.</td><td>SAF-1 to SAF-5</td></tr></tbody></table>",
+          "text": "<p>The table shows where each attribute comes from and which requirements specify it. “Normal operating conditions” means up to 50 concurrent users and up to 500 new cases per day (the Volunteer Administrators champion reported from a few to hundreds of cases per day). In priority order, security and safety take precedence over performance and usability.</p><table><thead><tr><th>Quality attribute</th><th>Stakeholder source</th><th>What was said</th><th>Requirements</th></tr></thead><tbody><tr><td>Performance</td><td>Volunteer Administrators champion (Assignment 4)</td><td>“I want the system to be very fast.”</td><td>PER-1 to PER-6</td></tr><tr><td>Usability</td><td>Volunteer Administrators champion (Assignment 4); Volunteers SME (Assignment 2)</td><td>“Easy to learn, and easy to use”; volunteers need “an easy and simple application”.</td><td>USA-1 to USA-5</td></tr><tr><td>Security (privacy)</td><td>Volunteer Administrators champion (Assignments 2 and 4)</td><td>Students’ and senior people’s data should not be exposed to volunteers; assigned volunteers see only their assigned cases or students.</td><td>SEC-1 to SEC-6</td></tr><tr><td>Reliability (data retention)</td><td>Volunteer Administrators champion (Assignment 4)</td><td>Store the volunteering activities of the last two years for reports; older data is not needed. The volunteer data must be updated after the end of each assignment.</td><td>REL-1 to REL-4, PER-4</td></tr><tr><td>Safety</td><td>Mayor (Assignment 1); Volunteer Administrators champion and Senior People champion (Assignment 2)</td><td>All volunteers must pass the police certificate check; certificates are verified for volunteers who teach children; senior-peers report health issues early.</td><td>SAF-1 to SAF-5</td></tr></tbody></table>",
           "history": [
             {
               "attributesChanged": {
@@ -7787,6 +6914,17 @@
                 "name": "T00758528"
               },
               "changedOn": "2026-12-07T07:24:29.773Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p>The quality attributes of the VMS are taken only from the stakeholder conversations in Assignments 1 to 4. The table shows where each attribute comes from and which requirements specify it. “Normal operating conditions” means up to 50 concurrent users and up to 500 new cases per day (the Volunteer Administrators champion reported from a few to hundreds of cases per day). In priority order, security and safety take precedence over performance and usability.</p><table><thead><tr><th>Quality attribute</th><th>Stakeholder source</th><th>What was said</th><th>Requirements</th></tr></thead><tbody><tr><td>Performance</td><td>Volunteer Administrators champion (Assignment 4)</td><td>“I want the system to be very fast.”</td><td>PER-1 to PER-6</td></tr><tr><td>Usability</td><td>Volunteer Administrators champion (Assignment 4); Volunteers SME (Assignment 2)</td><td>“Easy to learn, and easy to use”; volunteers need “an easy and simple application”.</td><td>USA-1 to USA-5</td></tr><tr><td>Security (privacy)</td><td>Volunteer Administrators champion (Assignments 2 and 4)</td><td>Students’ and senior people’s data should not be exposed to volunteers; assigned volunteers see only their assigned cases or students.</td><td>SEC-1 to SEC-6</td></tr><tr><td>Reliability (data retention)</td><td>Volunteer Administrators champion (Assignment 4)</td><td>Store the volunteering activities of the last two years for reports; older data is not needed. The volunteer data must be updated after the end of each assignment.</td><td>REL-1 to REL-4, PER-4</td></tr><tr><td>Safety</td><td>Mayor (Assignment 1); Volunteer Administrators champion and Senior People champion (Assignment 2)</td><td>All volunteers must pass the police certificate check; certificates are verified for volunteers who teach children; senior-peers report health issues early.</td><td>SAF-1 to SAF-5</td></tr></tbody></table>"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00758528@mytru.ca",
+                "name": "T00758528"
+              },
+              "changedOn": "2026-12-08T21:55:58.078Z"
             }
           ]
         },
@@ -8312,11 +7450,6 @@
               "id": "702",
               "guid": "67fa7265-54dd-4745-b618-f659fcada50a",
               "text": "<p>Context diagram: Figure 1 (Section 2.1); the ecosystem map and feature tree are in the Vision and Scope Document [REF-1].</p>",
-              "links": {
-                "reference": [
-                  "SRS-41"
-                ]
-              },
               "history": [
                 {
                   "addedLink": {
@@ -8331,6 +7464,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-07T06:47:09.959Z"
+                },
+                {
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-08T21:15:09.202Z",
+                  "removedLink": {
+                    "target": [
+                      "SRS-41"
+                    ],
+                    "type": "reference"
+                  }
                 }
               ]
             }
@@ -8852,7 +7999,20 @@
             {
               "id": "783",
               "guid": "d8f08b39-7850-4f9e-84eb-2329250f2919",
-              "text": "<p>The following low-fidelity sketches show three pages of the VMS web application as they would be shown to the customer. They illustrate the three use cases specified in detail and are not final designs.</p>"
+              "text": "<p>The following low fidelity sketches show three pages of the VMS web application as they would be shown to the customer. They illustrate the three use cases specified in detail and are not final designs.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "text": "<p>The following low-fidelity sketches show three pages of the VMS web application as they would be shown to the customer. They illustrate the three use cases specified in detail and are not final designs.</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-08T22:02:04.329Z"
+                }
+              ]
             },
             {
               "id": "784",
