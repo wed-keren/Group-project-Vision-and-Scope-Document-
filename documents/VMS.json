@@ -9,10 +9,10 @@
     "email": "t00758528@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-12-07T06:53:13.920Z",
+  "lastChangedOn": "2026-12-08T21:09:18.619Z",
   "lastChangedBy": {
-    "name": "T00758528",
-    "email": "t00758528@mytru.ca",
+    "name": "T00737402",
+    "email": "t00737402@mytru.ca",
     "company": "Thompson Rivers University"
   },
   "data": [
@@ -1739,7 +1739,20 @@
                     {
                       "id": "175",
                       "guid": "cb8c3715-7f9c-4734-9d0f-fd677c1e5275",
-                      "text": "<p>Green sub-branch joining a blue branch: a level-2 (L2) sub-feature of that L1 feature.</p>"
+                      "text": "<p>Green sub-branch joining a blue branch: a level-2 (L2) sub feature of that L1 feature.</p>",
+                      "history": [
+                        {
+                          "attributesChanged": {
+                            "text": "<p>Green sub-branch joining a blue branch: a level-2 (L2) sub-feature of that L1 feature.</p>"
+                          },
+                          "changedBy": {
+                            "company": "Thompson Rivers University",
+                            "email": "t00737402@mytru.ca",
+                            "name": "T00737402"
+                          },
+                          "changedOn": "2026-12-08T21:02:51.694Z"
+                        }
+                      ]
                     }
                   ]
                 },
@@ -2220,7 +2233,20 @@
                 {
                   "id": "209",
                   "guid": "675b1135-93cb-4b38-a83d-b71e7b448bac",
-                  "text": "<p><strong>PP-1 Schedule</strong><br><strong>Driver:</strong> Release 1.0 available by [date], after the government’s automated police certificate system goes live; release 1.1 by [date]</p>"
+                  "text": "<p><strong>PP-1 Schedule</strong><br><strong>Driver:</strong> Release 1.0 available by November 20, after the government’s automated police certificate system goes live; release 1.1 by December 10.</p>",
+                  "history": [
+                    {
+                      "attributesChanged": {
+                        "text": "<p><strong>PP-1 Schedule</strong><br><strong>Driver:</strong> Release 1.0 available by [date], after the government’s automated police certificate system goes live; release 1.1 by [date]</p>"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00737402@mytru.ca",
+                        "name": "T00737402"
+                      },
+                      "changedOn": "2026-12-08T21:05:57.897Z"
+                    }
+                  ]
                 },
                 {
                   "id": "210",
@@ -2240,7 +2266,20 @@
                 {
                   "id": "213",
                   "guid": "9ab405df-d65c-42ee-9d8c-8c2081b7b7f1",
-                  "text": "<p><strong>PP-5 Cost</strong><br><strong>Constraint:</strong> Budget of $[amount], funded by the city and local business sponsors</p>"
+                  "text": "<p><strong>PP-5 Cost</strong><br><strong>Constraint:</strong> Budget of $10,000, funded by the city and local business sponsors</p>",
+                  "history": [
+                    {
+                      "attributesChanged": {
+                        "text": "<p><strong>PP-5 Cost</strong><br><strong>Constraint:</strong> Budget of $[amount], funded by the city and local business sponsors</p>"
+                      },
+                      "changedBy": {
+                        "company": "Thompson Rivers University",
+                        "email": "t00737402@mytru.ca",
+                        "name": "T00737402"
+                      },
+                      "changedOn": "2026-12-08T21:09:18.619Z"
+                    }
+                  ]
                 }
               ]
             }
